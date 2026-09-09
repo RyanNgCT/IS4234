@@ -133,9 +133,8 @@ Stakeholder drivers and needs $\rightarrow$ Enterprise goals $\rightarrow$ Align
 #### Example
 NUS directly adopts COBIT framework
 - specify how NUS IT is governed and adopts COBIT
-#### Discussion: Ranking of 3 groups
+#### Discussion: Ranking of 3 stakeholder groups
 Jack Ma's perspective.
 - **Consumers** first because we serve them and they pay for our products and services
 - **Employees** second because they are family
 - **Investors** third because they are not always loyal
-
