@@ -80,16 +80,16 @@ Provides the most in terms of data protection. To be used as a reference and com
 - good example of a data protection law
 
 > [!note] GDPR
->  GDPR is an EU law on data protection and privacy in the European Union and the European Economic Area
+>  **GDPR** is an EU law on data protection and privacy in the European Union and the European Economic Area
 
-#### Material Scope
+GDPR applies when we monitor EU citizens.
+### Material Scope
 All organizations holding and processing EU resident's personal data regardless of geographic location.
 - if EU resident can use one's platform or application, then one needs to comply with GDPR
-
-#### Territorial Scope
+### Territorial Scope
 Scope is not limited to the geographical territory of the EU
 - setting of the territorial scope: depends on whether we need to monitor the behaviour of data subjects in the EU
-#### Rights of data subjects
+### Rights of data subjects
 EU cares quite a lot about various aspects of data privacy and security
 - other countries data privacy regulations are usually a subset of that of the GDPR.
 
@@ -102,7 +102,6 @@ EU cares quite a lot about various aspects of data privacy and security
 	- right to data portability
 
 3. Right to object and automated individual decision-making
-
 #### Discussion: Clearview AI
 Purpose is to enable law enforcement to investigate crime and surveillance.
 - facial recognition solutions which are used to identify individuals that are captured in photographs.
@@ -117,8 +116,89 @@ Operate in the US and support law enforcement in the US
 Some EU residents were concerned that their personal photographs were included in Clearview's database.
 - confirmed that their photos are in the database
 - EU privacy watchdog (i.e. Dutch Data Protection Agency) imposed fines on Clearview for illegal data collection.
+	- heavily violate data subject's rights
+
 - GDPR still applies to them in this case as they process EU residents information.
 	- Photos downloaded from the web are not only limited to persons outside of the EU (technically and economically impossible to do so).
+	- When downloading information, they won't explicitly tell people that they are collecting their photos and seek their consent before doing so.
+	- however, the company does not feel that they are subject to GDPR.
+	- Clearview AI voluntarily responded to respondents initially, but they have terminated the practice of responding to EU residents.
+		- photos are already in the database, so they obviously already violate subject's rights.
+
+- continuous monitoring activities on social media platforms
+
+Violate the lawfulness and unfairness principles
+- don't respect data subjects because they are not informed
+- violations include:
+	- unlawful processing of personal (biometric) data
+	- not fully inform citizens about processing
+	- not responding to access requests by citizens (need to respond to queries)
+	- not designating a representative in the EU
+### Key Data Protection Principles
+1. Lawfulness, fairness & Transparency
+	- how to argue that data activities are lawful? we can use a set of criteria
+		- consent provided
+		- contract: contract between company and data subject
+		- legal obligations: justification of purpose of collection (i.e. know your customer)
+		- vital interests: needed to provide vital interest of the data subject or another person
+		- public task: processing is necessary for a task in public interest (due to law enforcement's request), can also serve as a lawful base
+		- legitimate interests: collection of data in banks to detect fraud, business analytics purposes
+			- if one already gives consent and signs a contract, then this is already provided
+
+2. Purpose limitation $\textemdash$ collect data for legitimate purposes that are explicitly specified only.
+
+3. Data minimization
+
+4. Accuracy
+
+5. Storage Limitation
+
+#### Discussion: Amazon surveillance of workers
+French Data Protection Authority found that they violated several principles of the GDPR. They want to fine Amazon because they send a warning to Amazon that monitoring employees is unethical.
+
+- **failure to comply with data minimization principles:** company does not need access to every detail of quality and productivity indicators.
+	- company can be limited if agencies always argue that it violates data minimization.
+	- very debatable, since granular data collection can be necessary to improve efficiency and managing the employees $\implies$ challenging to quantitatively evaluate this 
+
+- **failure to ensure lawful data processing:**
+	- stow machine gun indicator: if employee scans items too quickly
+	- idle time: scanner downtime
+	- latency under 10 minutes
+	- Amazon has historical data and thus they have some background information on how the indicators can be meaningful in profiling workers.
+		- from a regulator's POV, it may seem that it does not comprehensively indicate performance
+		- costly to fight against the government, but it does not mean that they fully agree with the law.
+
+- **failure to comply with obligation to provide information & transparency**
+	- Amazon only informed employees in the warehouse, while temporary workers were not properly informed
+
+- **failure to comply with obligation to ensure security of personal data**
+	- weak passwords and shared accounts
+
+On paper, rights seem easy to implement, but this is hard in practice.
+
+### Representative
+If deemed to be a data controller, then need to assign a representative.
+- since they have no person in the EU, then we cannot effectively implement and enforce the GDPR on Clearview AI.
+- how to effectively have cross jurisdiction.
+
+#### Discussion: TraceTogether token
+Recording of movement to more effectively manage contact tracing efforts.
+- TT data used by law enforcement for criminal investigations.
+
+Violation of the purpose limitation principle of the GDPR
+- data is only used for public health issues, without recollecting consent for other purposes such as criminal tracking and criminal investigations.
+- not very lawful to a certain extent even though it may be for a "public task" reason.
+	- if said outright that it is used for criminal tracking, the effectiveness of this will be decreased (i.e. data can be manipulated)
+
+We should try to uphold consent, but in reality it is a dilemma.
+- culture and norm in Europe is different.
+- in China, there won't be a fuss as they know that the govt prioritize public safety over individual privacy rights.
+
+#### Discussion: GoJek
+Criteria: They do not need to continuously monitor EU citizens as part of their business.
+- GDPR does not apply to them as the business nature is different.
+- does not matter if they do business or are located in the EU.
+
 ## Local Data Governance Examples & Guidelines
 
 ### Data Protection Trustmark Certification

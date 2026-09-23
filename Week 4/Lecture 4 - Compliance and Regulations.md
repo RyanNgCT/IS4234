@@ -208,6 +208,7 @@ It is common to engage third party vendors, suppliers, collaborators from supply
 Constraints arising from a technology level.
 #### 1. Fragmented systems and data
 Common problem in enterprises because data is everywhere, no consolidation.
+- solution is to create a single source of truth
 #### 2. Legacy systems & manual processes
 Another typical problem.
 - i.e. banks are still using legacy systems like Excel and pivot tables to process transactions
@@ -224,11 +225,11 @@ Utilization and understanding of technologies keep improving.
 	- already adopted by card networks like VISA and MasterCard since they process large amounts of data as well.
 	- for the rest of financial institutions, it is not widely adopted.
 #### Discussion: MAS COSMIC Platform, 2024
-First *centralized digital platform* to **facilitate sharing of customer information** among Financial institutions to **combat** money laundering, terrorism financing and proliferation financing globally.
+First *centralized digital platform* to **facilitate sharing of customer information** among financial institutions to **combat** money laundering, terrorism financing and proliferation financing globally.
 - *co-developed* by the regulator MAS and 6 major commercial banks in Singapore.
 	- DBS, OCBC, UOB, Citibank, HSBC and StanChart Bank
 
-- COSMIC participant FI may share customer information with another FI if said customer's profile or behaviour displays red flags (objectively-defined indicators).
+- COSMIC participant FI may share customer information with another FI if said customer's profile or behaviour **displays red flags** (objectively-defined indicators).
 	- defining red flags depends on the FIs themselves.
 	- confidentiality of customers may be violated in this case.
 
@@ -290,7 +291,7 @@ Don't have a physical location in Singapore, only an office in the UK.
 > - 11 CIIs: energy, water, banking and finance, healthcare, land transport, aviation, maritime transport, infocomm, media, security and emergency services, government
 #### Example: Marina Bay Sands
 Services is more of retail and entertainment $\textemdash$ not essential.
-- impact on a societal level is limited to an extent (reputational damage because it contains the name "Singapore").
+- impact on a societal level is *limited to an extent* (reputational damage, however is present because it contains the name "Singapore").
 #### Objectives*
 - strengthen protection of CIIs against cyber-attacks.
 - authorize CSA to prevent and respond to cyber threats and incidents.
@@ -366,12 +367,14 @@ Under the Security and Futures Act, there are a list of prohibited conducts.
 - dissemination of illegal transaction information
 - continuous disclosure
 ##### Discussion: KTL ex-CEO false trading
-KTL Global ex-CEO Tan colluded with Tang to create a false appearance of active trading in KTL shares.
-- trading is not authentic.
-- try to bring up or inflate the trading price, so that it will not be delisted from SGX because of failing to meet minimum requirements (SGD 0.20 for 6 months).
-	- want to avoid the risk of not having investors on the stock market.
-	- KTL ran the risk of being delisted and labelled an unvaluable company.
+KTL is a rigging equipment supplier return fresh food supplier.
 
-- violated the law and was sentenced to jail for 8 months.
+KTL Global ex-CEO Tan colluded with Tang to create a **false appearance of active trading in KTL shares**.
+- trading is not authentic.
+- try to **inflate trading price**, so that it will not be delisted from SGX because of failing to meet minimum requirements (SGD 0.20 for 6 months).
+	- want to avoid the risk of not having investors on the stock market.
+	- KTL ran the risk of being delisted and labelled an "unvaluable company".
+
+- CEO Tan violated the law and was sentenced to jail for 8 months for false trading.
 #### Regulation of Business Environment in Singapore
 Is the business environment in Singapore over or under-regulated?
