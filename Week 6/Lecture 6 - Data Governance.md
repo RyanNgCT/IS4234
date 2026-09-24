@@ -1,83 +1,118 @@
 ## Introduction to Data Governance
 ### Motivation
-Previously, companies don't really consider data as an asset that should be protected.
-- whereas not, it is important
-- leakage of data can led to reputational and financial losses
-
+Previously, companies don't really consider data as an **asset** that **should be protected** and **well-governed**.
+- leakage or mishandling of data can led to **reputational** and **financial** losses.
+#### Importance of Data Governance
+- Growing amount of data (~175 Zettabytes or $\sim 175 \times 2^{70}$ bytes by 2025)
+- Growing number of people working with data
+- methods of data collection advancing (i.e. real-time data collection)
+- new types and sensitive data is being collected $\implies$use cases of data are increasingly (but we need to determine if these are all appropriate)
+- new regulations and ethical concerns regarding data collection and usage
 #### Data Security Incidents
-1. Singtel Optus Incident 2022 $\textemdash$ Optus hit with class action lawsuit in 2022
-	- telecommunications subsidiary in Australia with wide market coverage
-	- telecomms service was down due to an incident $\implies$ infrastructure will also be affected (i.e. monitoring tools in hospitals) and the harm caused can be severe
+There are many data-related incidents everyday around the world. Indicates that cybersecurity-related data governance is a issue that companies continuously need to solve.
 
-2. Centrepoint Energy, a CII firm in the US disclosed a data breach
-	- awaiting penalties from regulatory bodies
-	- if critical services are down (availability) or data has been breached (confidentiality), this would be severe
-	- if in Singapore, if we assume that it is not government-owned, then both the PDPA and the cybersecurity act both apply to them.
+1. **Singtel Optus Incident 2022** $\textemdash$ hit with class action lawsuit in 2022 after breach
+	- telecommunications subsidiary in Australia of SingTel with wide market coverage
+	- telecommunications service was down due to a cyber incident $\implies$ infrastructure will be **affected** (i.e. monitoring tools in hospitals) and the associated harm caused can be severe
+	- in Singapore's context, this is a privately-owned CII.
 
+2. **Centerpoint Energy**, a CII power firm in the US disclosed a data breach
+	- US utility company based in Houston Texas that provides electric and natural gas services.
+	- awaiting penalties from regulatory bodies.
+	- if critical services are down (availability) or data has been breached (confidentiality), the impact on society is severe.
+	- if in Singapore and we assume that Centerpoint is **not government-owned**, then both the PDPA and the cybersecurity act both apply to them..
 #### Data Privacy Incidents
-Relates to disclosure of data and privacy matters
-1. Meta incident $\textemdash$ Cambridge Analytica scandal
-	- did not fully disclose how data collected on the platform would be used (and sold)
+Relates to appropriate disclosure of data and privacy matters.
+1. **Meta incident** $\textemdash$ Cambridge Analytica scandal
+	- Meta did not fully disclose how data collected on the platform would be used (and sold to 3rd parties)
+		- consumers assume that user privacy protection is strong on this platform
+		- as long as consumers participate in one of their surveys, the 3rd party doing the survey will be able to recommend the survey to one's Facebook friends
+
 	- Meta allowed Cambridge Analytica to access user's personal data $\implies$ intrusion of privacy
 	- whistleblower highlighted this incident
+		- eventually, settled legal action for the Cambridge Analytica data breach (i.e. agree to resolve case with stakeholders without judge/jury making decision)
 
-2. Sephora Incident $\textemdash$ opting in/out from data sharing programs are not adhered to
-	- misleading of customer, fraudulent practices that violate data subject's rights.
-
+2. **Sephora Incident** $\textemdash$ opting in/out from data sharing programs are not adhered to by the company
+	- misleading customers, using fraudulent practices that *violate* data subject's rights.
 ### What exact should we govern?
-In addition to security and privacy, we care about:
-- **fair use of data:** abuse or infringement of intellectual property
-- **data quality** (is how we can demonstrate that we have good data governance) $\implies$ accuracy, authenticity/integrity, timeliness and relevance for business problems, consistency in format, completeness of data
+In addition to **security** and **privacy** of data, we care about:
+- ==**fair use of data:**== do organizations abuse or infringement of intellectual property in their activities utilizing the data.
+<br>
+- ==**data quality**== is how we can demonstrate that we have good data governance
+	- *aspects include:* accuracy, authenticity/integrity, timeliness, relevance to business problems, consistency in terms of format and definitions, completeness of data
 	- if data is tampered or modified in some way, we have to fix it
+<br>
+- ==**data ownership:**== accountability for the quality, security and appropriate use of data assigned 
+	- how responsibilities are split?
+	- engaging external data processors or use internal processing (handle by the company itself)?
+	- these need to be *institutionalized and formalized* in policy, user training or system configurations to demonstrate a mature approach to data governance
+	- poor data governance have inconsistent and ad-hoc ways to manage the data.
+<br>
+- ==**people**:== could be one source of collecting and using data
+	- need to have policies to well-govern people collecting the data as well.
+<br>
+- ==**data collection:**== dealing with *data minimization principles*
+	- do we only collect the data when it is **required for business purposes** $\implies$ being able to justify the data collection.
+	- collecting data outside of necessity can be seen as:
+		- dangerous $\textemdash$ higher risk of data leakage with more information that is collected.
+		- unfair $\textemdash$ abuse the data subjects.
 
-- **data ownership:** how the responsibilities are split
-	- engaging external data processors or use internal processing
-	- these need to be institutionalized and formalized in policy, training or system configurations
-
-- **people**: could be a source of collecting the data
-	- need to have policies to well-govern them
-
-- **data collection:** *data minimization principles*
-	- do we only collect the data when it is needed for business purposes $\implies$ being able to justify this is a good business practice
-	- collecting data outside of necessity can be unfair $\textemdash$ abuse the data subjects.
-
-If we come with some ways to repair data, it will be adhoc.
-
+> [!fail] Sensitive data is not an attribute
+> Based on the *sensitivity or classification level*, we can implement corresponding ways to protect it.
+> - regardless of the classification, data governance **should still be applied**!
 ### Data Governance & Decision Domains
-Data lifecycle:
-- planning (follow data minimization principles) $\rightarrow$ collection (data quality) $\rightarrow$ process $\rightarrow$ usage (appropriate: security, privacy, fairness) $\rightarrow$ disposal / archival
+> [!note] Data Governance 
+> **Data Governance** encompasses *technical, policy and regulatory frameworks* to **manage data** across its lifecycle, from creation to deletion and across different policy domains (i.e. health, research, public administration and finance).
+#### Data lifecycle
+**planning** (follow data minimization principles) $\rightarrow$ **collection** (data quality is guaranteed) $\rightarrow$ **processing** (reduce bias in building algorithms and software systems) $\rightarrow$ **usage** (appropriateness: security, privacy, fairness) $\rightarrow$ **disposal / archival**
+#### OECD Framework for Data Governance
+Has five interrelated decision domains.
+![data-governance-domains|420](../assets/data-governance-domains.png)
 #### Discussion: DBS Data Governance
-Has some key principles to guide the data practice. They can reflect some key dimensions $\textemdash$ security, privacy and fair usage
-1. ==Keeping data safe and secure:== data protection
-	- Enterprise Data Security Framework which covers security classification, risk management, security, ownership and accountability
-	- At technical level, they have **Arculus**: next-gen in-house data policy engine
-		- enables access to data at *a persona-level*, on a more granular level $\textemdash$ each individual users have their own profiles through the use of third party solutions
-		- provision of real-time anomaly detection, proactive support and enhanced surveillance.
-		- i.e. hardware ID, geolocation, time of data access, data action performed (i.e. massive data download?)
+Has three key principles to guide data management practices. They can reflect **security, privacy and fair usage** are emphasized across all their business domains.
+##### 1. Keeping data safe and secure
+- Relates to data protection.
+- *Arrangement 1:* Enterprise Data Security Framework (EDSF) which covers security classification, risk management, security, as well as data ownership, responsibilities and accountability.
+- *Arrangement 2:* At technical level, they have **Arculus**: next-gen in-house data policy engine
+	- for more traditional systems, access is granted via roles
+	- enables access to data at *a persona-level*, on a **more granular level** $\textemdash$ each individual users have their own profiles through the use of third party solutions to *enhance data security.*
+		- involves profiling users via hardware ID, geolocation (access location), time of data access, low-level data action performed on the platform
+		- profiling allows DBS to categorize people
 
-2. ==Use data responsibly:== building trust through fair, ethical and responsible usage of data & AI (fairness to customers)
-	- Responsible Data Use framework to ensure data use is **lawful** (what can one collect), **ethical** (abuse of consumers, is more subjective) and **fair** (how one uses the data).
-		- data can be handled by humans alone or can be delegated to automated software and AI
+	- provision of real-time anomaly detection, proactive support, self-healing and enhanced surveillance $\implies$ keep data safe and secure.
+##### 2. Use data responsibly
+- building trust through fair, ethical and responsible usage of data & AI (fairness to customers)
 
-	- PURE framework
-		- Purposeful: valid business problem?
-		- Unsurprising: when following common sense, the data activity is expected?
-		- Respectful: to consumers and stakeholders
-		- Explainable: justifiable data decisions?
+- *Arrangement 1:* Responsible Data Use (RDU) framework to ensure data use is ==**lawful**== (what can one collect), ==**ethical**== (is there abuse of consumers) and ==**fair**== (how one uses the data).
+	- ethical and moral components are highly subjective and open to debate.
+	- data can be handled by humans or can be delegated to automated software and AI (adopting a hybrid approach).
+	- want to ensure that there are deliberate arrangement in handling and using data.
+	- To ensure all teams follow the framework, there is a Responsible Data Use committee to deal with issues on a **structural level**.
 
-	- To ensure all teams follow the framework, there is a Responsible Data Use committee to deal with issues (structural level)
+- *Arrangement 2:* PURE framework
+	- **Purposeful:** data serving valid business problem?
+	- **Unsurprising:** following common sense, is the data activity is expected?
+	- **Respectful**: to consumers and stakeholders
+	- **Explainable**: are there justifiable data decisions made?
 
-	- AI Governance Principles $\textemdash$ data safety, responsible usage and stringent privacy
+- *Arrangement 3:* AI Governance
+	- use the same three principles of **data safety, responsible utilization and stringent privacy.**
+	- have built two in-house solutions for unified data governance
+		- Advancing DBS with AI (ADA) $\textemdash$ centralize data and ensure governance and data quality.
+		- AI protocol and knowledge repository (ALAN)  $\textemdash$ accelerate AI tools creation and deployment
 
-	- always uphold trust through privacy posture.
-
-	- although they do not sell personal data for financial gain, they can still from time to time disclose personal data to DBS personnel or 3rd parties, any time they think it is reasonable to do so.
-		- i.e. between DBS and other banks or insurance companies.
-
-3. ==Upholding trust through our privacy posture:== place privacy at the heart of product design and services.
+	![dbs-use-data-responsibly|550](../assets/dbs-use-data-responsibly.png)
+##### 3. Upholding trust through our privacy posture 
+- place privacy at the heart of product design and services.
+- DBS has attain the Data Protection Trustmark certification from IMDA
+- principles include: ensuring **transparency**, **respecting** stakeholder's **privacy**, **intentionally embedding** data protection impact assessments, adhering to **established data breach management processes** and regular **employee training**
+##### Does DBS sell customer's data?
+Although they **do not sell** personal data for financial gain, they can still from time to time *disclose personal data* to DBS personnel or 3rd parties, any time it is justifiable to do so.
+- at privacy policy level, this is already disclosed to consumers.
+- i.e. sharing data to cybersecurity vendors, insurance companies, credit card companies and other banks.
 ## GDPR
-Provides the most in terms of data protection. To be used as a reference and common understanding of data governance.
-- good example of a data protection law
+Provides the most comprehensive requirements in terms of **data protection**. To be used as a reference and common understanding of data governance.
+- good example of a leading data protection law
 
 > [!note] GDPR
 >  **GDPR** is an EU law on data protection and privacy in the European Union and the European Economic Area
