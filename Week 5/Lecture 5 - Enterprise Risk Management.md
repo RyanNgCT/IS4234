@@ -278,10 +278,11 @@ Need to **group related risks** and then subsequently analyse their interactions
 Simplest form of graphical representation where same set of risks on both axes.
 - risk indicator usually indicated by an `X`
 
-![risk-interaction-map|400](../assets/risk-interaction-map.png)
+	![risk-interaction-map|420](../assets/risk-interaction-map.png)
 
 #### Correlation Matrix
 Shows risk interactions based on historical data.
+
 **Example:** Construction cost risk matrix, where `max` $=1$ and `min`$=0.1$
 ![correlation-matrix|450](../assets/correlation-matrix.png)
 

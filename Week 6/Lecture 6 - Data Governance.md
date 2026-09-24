@@ -71,8 +71,9 @@ Has five interrelated decision domains.
 #### Discussion: DBS Data Governance
 Has three key principles to guide data management practices. They can reflect **security, privacy and fair usage** are emphasized across all their business domains.
 ##### 1. Keeping data safe and secure
-- Relates to data protection.
+Relates to data protection.
 - *Arrangement 1:* Enterprise Data Security Framework (EDSF) which covers security classification, risk management, security, as well as data ownership, responsibilities and accountability.
+<br>
 - *Arrangement 2:* At technical level, they have **Arculus**: next-gen in-house data policy engine
 	- for more traditional systems, access is granted via roles
 	- enables access to data at *a persona-level*, on a **more granular level** $\textemdash$ each individual users have their own profiles through the use of third party solutions to *enhance data security.*
@@ -83,157 +84,292 @@ Has three key principles to guide data management practices. They can reflect **
 ##### 2. Use data responsibly
 - building trust through fair, ethical and responsible usage of data & AI (fairness to customers)
 
-- *Arrangement 1:* Responsible Data Use (RDU) framework to ensure data use is ==**lawful**== (what can one collect), ==**ethical**== (is there abuse of consumers) and ==**fair**== (how one uses the data).
+- *Arrangement 1:* **Responsible Data Use (RDU)** framework to ensure data use is ==**lawful**== (what can one collect), ==**ethical**== (is there abuse of consumers) and ==**fair**== (how one uses the data).
 	- ethical and moral components are highly subjective and open to debate.
 	- data can be handled by humans or can be delegated to automated software and AI (adopting a hybrid approach).
 	- want to ensure that there are deliberate arrangement in handling and using data.
 	- To ensure all teams follow the framework, there is a Responsible Data Use committee to deal with issues on a **structural level**.
-
-- *Arrangement 2:* PURE framework
+<br>
+- *Arrangement 2:* **PURE framework**
 	- **Purposeful:** data serving valid business problem?
 	- **Unsurprising:** following common sense, is the data activity is expected?
 	- **Respectful**: to consumers and stakeholders
 	- **Explainable**: are there justifiable data decisions made?
-
-- *Arrangement 3:* AI Governance
+<br>
+- *Arrangement 3:* **AI Governance Framework**
 	- use the same three principles of **data safety, responsible utilization and stringent privacy.**
 	- have built two in-house solutions for unified data governance
 		- Advancing DBS with AI (ADA) $\textemdash$ centralize data and ensure governance and data quality.
 		- AI protocol and knowledge repository (ALAN)  $\textemdash$ accelerate AI tools creation and deployment
 
-	![dbs-use-data-responsibly|550](../assets/dbs-use-data-responsibly.png)
+	![dbs-use-data-responsibly|510](../assets/dbs-use-data-responsibly.png)
 ##### 3. Upholding trust through our privacy posture 
 - place privacy at the heart of product design and services.
 - DBS has attain the Data Protection Trustmark certification from IMDA
 - principles include: ensuring **transparency**, **respecting** stakeholder's **privacy**, **intentionally embedding** data protection impact assessments, adhering to **established data breach management processes** and regular **employee training**
 ##### Does DBS sell customer's data?
-Although they **do not sell** personal data for financial gain, they can still from time to time *disclose personal data* to DBS personnel or 3rd parties, any time it is justifiable to do so.
-- at privacy policy level, this is already disclosed to consumers.
+Although they **do not sell** personal data for financial gain, they can still from time to time *disclose personal data* to DBS personnel or 3rd parties, any time it is **justifiable** to do so.
+- at a privacy policy level, this is already disclosed to consumers.
 - i.e. sharing data to cybersecurity vendors, insurance companies, credit card companies and other banks.
 ## GDPR
 Provides the most comprehensive requirements in terms of **data protection**. To be used as a reference and common understanding of data governance.
 - good example of a leading data protection law
+- effective since May 2018
 
 > [!note] GDPR
->  **GDPR** is an EU law on data protection and privacy in the European Union and the European Economic Area
+>  **GDPR** is an EU law on data protection and privacy in the *European Union* and the *European Economic Area*.
 
-GDPR applies when we monitor EU citizens.
+GDPR applies when **organizations monitor EU citizens**.
+- does not matter if company does business in the EU
+- does not matter if company was not the one performing data collection (i.e. buying or sharing EU personal data from other parties)
 ### Material Scope
-All organizations holding and processing EU resident's personal data regardless of geographic location.
+All organizations holding and processing EU resident's personal data *regardless of geographic location*.
 - if EU resident can use one's platform or application, then one needs to comply with GDPR
+
+> [!error] GDPR does not apply to
+> 1. activity outside the scope of law
+> 2. member states when carrying out activities within scope of the Treaty of the EU
+> 3. **purely personal or household activities** (with no professional/corporate connection)
+> 	- i.e. accidentally leaking EU friend's details in misconfigured Google Sheets will not result in liabilities.
+> 4. competent authorities for **investigation, detection and prosecution** of criminal offenses or **enforcement** of criminal penalties.
 ### Territorial Scope
-Scope is not limited to the geographical territory of the EU
-- setting of the territorial scope: depends on whether we need to monitor the behaviour of data subjects in the EU
+Scope is **not limited** to the geographical territory of the EU, also applicable to processing by controllers outside of the EU.
+- setting of the territorial scope: depends on whether we **monitor the behaviour of data subjects** in the EU
+- i.e. natural persons tracked on internet, with *potential subsequent use* for
+	- profiling the data subjects
+	- take decisions concerning the data subject
+	- predicting data subject's preferences, behaviours and attitudes
 ### Rights of data subjects
 EU cares quite a lot about various aspects of data privacy and security
 - other countries data privacy regulations are usually a subset of that of the GDPR.
-
-1. Information and access of personal data
-
-2. Rectification & Erasure
-	- if there is an error (data accuracy issue), then companies need to fix the error
-	- data subjects have a right to erasure (i.e. to be forgotten) $\implies$ able to request deletion of personal information.
-	- right to restriction of processing (i.e. cannot process using AI agents)
-	- right to data portability
-
-3. Right to object and automated individual decision-making
+#### 1. Information and access of personal data
+- right to be informed
+- right of access: 
+	- can obtain confirmation of processing of personal data
+	- if personal data is processed, subject can ask for said data
+#### 2. Rectification & Erasure
+- if there is an **error** (data accuracy issue), then companies need to **fix the errors** in the data
+- data subjects have a right to **erasure /deletion** (i.e. right to be forgotten) $\implies$ able to request deletion of personal information if not using services of organization.
+	- companies have to respond to data subject's request and make sure that they have proof of data deletion when requested.
+- right to **restriction of processing** (i.e. cannot process data, whether using human or AI methods)
+- right to **data portability**
+#### 3. Right to object and automated individual decision-making
+- right to object
+- right to avoid automated individual decision making (inclu. profiling)
 #### Discussion: Clearview AI
-Purpose is to enable law enforcement to investigate crime and surveillance.
+Purpose is to **enable law enforcement** to investigate crime and conduct surveillance on citizens.
 - facial recognition solutions which are used to identify individuals that are captured in photographs.
 - access to 70 billion images
 - trained on the most advanced dataset
+$$
+\begin{align}
+\\
+\end{align}
+$$
 
-Operate in the US and support law enforcement in the US
-- don't have a branch in the EU, since it will be difficult for them to comply with GDPR
+Operate in the US and US support law enforcement
+- **don't have a branch in the EU**, since it will be difficult for them to comply with GDPR
 - does not serve the EU market
 - their address is in New York (not physically in the EU)
 
 Some EU residents were concerned that their personal photographs were included in Clearview's database.
-- confirmed that their photos are in the database
-- EU privacy watchdog (i.e. Dutch Data Protection Agency) imposed fines on Clearview for illegal data collection.
+- Clearview AI confirmed that their photos are in the database.
+- EU privacy watchdog (i.e. Dutch Data Protection Agency) *imposed fines on Clearview* for illegal data collection.
 	- heavily violate data subject's rights
+##### GDPR Applicability to Clearview AI
+GDPR still applies to them in this case as they process EU residents information.
+- Photos downloaded from the web are **not only limited** to persons outside of the EU (technically and economically impossible to do so).
+- Clearview does not reach out the data subjects for consent before downloading their photos $\implies$ **right to be informed** is **violated**.
+- practice the *continuous monitoring* of data subjects on social media platforms
+##### Clearview's POV
+The company does not feel that they are subject to GDPR.
+- during the time where Clearview is growing, they did not have SOPs for answering of queries.
 
-- GDPR still applies to them in this case as they process EU residents information.
-	- Photos downloaded from the web are not only limited to persons outside of the EU (technically and economically impossible to do so).
-	- When downloading information, they won't explicitly tell people that they are collecting their photos and seek their consent before doing so.
-	- however, the company does not feel that they are subject to GDPR.
-	- Clearview AI voluntarily responded to respondents initially, but they have terminated the practice of responding to EU residents.
-		- photos are already in the database, so they obviously already violate subject's rights.
+Clearview AI voluntarily responded to respondents initially, but they have terminated the practice of responding to EU residents.
+- company is still responsible for answering EU residents.
+- photos of subjects are still included in the database, so they obviously already violate subject's rights.
 
-- continuous monitoring activities on social media platforms
+Poor excuse provided by Clearview to not comply with GDPR.
+##### Further Discussion: Clearview AI violations of GDPR lawful bases
+Violates the **lawfulness and unfairness principles** (see below). These include the following categories:
+- not fully informing users about processing
+	- not lawful and is unfair, because consent was not given for collecting personal and biometric data
+	- not transparent, as the data was collected secretly.
 
-Violate the lawfulness and unfairness principles
-- don't respect data subjects because they are not informed
-- violations include:
-	- unlawful processing of personal (biometric) data
-	- not fully inform citizens about processing
-	- not responding to access requests by citizens (need to respond to queries)
-	- not designating a representative in the EU
+- not responding to access requests by citizens 
+	- need to respond to queries and cannot just avoid them
+
+- not designating a representative in the EU
 ### Key Data Protection Principles
-1. Lawfulness, fairness & Transparency
-	- how to argue that data activities are lawful? we can use a set of criteria
-		- consent provided
-		- contract: contract between company and data subject
-		- legal obligations: justification of purpose of collection (i.e. know your customer)
-		- vital interests: needed to provide vital interest of the data subject or another person
-		- public task: processing is necessary for a task in public interest (due to law enforcement's request), can also serve as a lawful base
-		- legitimate interests: collection of data in banks to detect fraud, business analytics purposes
-			- if one already gives consent and signs a contract, then this is already provided
+#### 1. Lawfulness, Fairness & Transparency
+How to *interpret or argue* that data activities are lawful? $\textemdash$  this could be more ambiguous
 
-2. Purpose limitation $\textemdash$ collect data for legitimate purposes that are explicitly specified only.
+> [!example] Criteria for evaluating lawfulness
+> **At least one** of the six lawful bases for processing as below <u>**must**</u> apply.
+> - **consent**: provided by data subjects?
+> - **contract**: contract between company and data subject regarding data collection, processing and archival
+> - **legal obligations:** justification of *purpose of collection* (i.e. know your customer practices in customer requires orgs to request for personal information and collect photographs etc.)
+> - **vital interests:** needed to *protect the interests* of the data subject or another person
+> 	- i.e. hospital collecting sensitive bio-data for medical treatments. 
+> - **public task:** processing is necessary for a *task in public interest* (due to law enforcement's or official request etc.)
+> - **legitimate interests:** collection of data in banks to detect fraud, business analytics purposes
+> 	- if one already gives consent and signs a contract, then this is already provided
+> 	- i.e. for DBS collects transaction data and other data related for business intelligence (fraud detection, prediction etc.)
 
-3. Data minimization
+$$
+\begin{align}
+\\\\
+\end{align}
+$$
+> [!warning] Remark
+> - Legitimacy and importance or vitality of interest are **subjective** and up for debate. 
+> - Need to ensure the designs are reasonable.
+#### 2. Purpose limitation 
+Collect and process data for **legitimate purposes** that are explicitly specified to data subject, cannot use for others not agreed upon.
+#### 3. Data minimization
+Only collect and process as much data as is **absolutely necessary** for the purposes specified.
+#### 4. Accuracy
+Organizations must keep data **up-to-date and accurate**.
+#### 5. Storage Limitation
+Organizations can only store PII data for as long as necessary for the specified purpose.
+#### 6. Confidentiality & Integrity
+Processing must be done in ways to ensure appropriate or reasonable security (i.e. CIA, with C using encryption).
+#### 7. Accountability
+Data controller responsible for being able to demonstrate GDPR compliance with all the above principles.
+#### Discussion (for Point 1): Amazon surveillance of workers
+Data collection relating to worker's productivity, correlated with movements of the hand-held devices.
+- move too fast or stays still for more than 10 minutes: red flags for productivity (to profile employees)
+- will affect employee's appraisal, evaluation, bonuses and contract renewal
 
-4. Accuracy
+French Data Protection Authority (CNIL) found that they **violated several principles of the GDPR**. Amazon was fined $\texteuro 27$ million to send a warning to Amazon that *monitoring employees* is **unethical**.
+- used sort of a "detour method" to get their warning across.
+##### 1. Failure to comply with data minimization principles (GDPR Art. 5.1.c)
+- according to CNIL, Amazon does not require access to every detail of employee's quality and productivity indicators.
+	- such indicators used to "provide assistance" to employees or reassign them.
+	- can still use more traditional ways to monitor their productivity.
+	- nowadays companies profile or use sensors on employees on more of an individual level.
+- innovation of companies can be *severely restricted* if enforcement bodies argue that it violates data minimization.
+- **very debatable**, as granular data collection can be **necessary** to improve efficiency and better manage the employees
+	- challenging to *quantitatively evaluate* the rights of employees and the employer
+	- sometimes, it relies on committee's personal judgements.
+##### 2. Failure to ensure lawful data processing
+CNIL restricted committee consider three indicators used by the company to be illegal. Amazon use these three **biased (and siloed) indicators** to evaluate warehouse employee performances.
+- *stow machine gun indicator* $\textemdash$ signals an error when employee scans items too quickly, $\lt 1.25$s from previous item $\implies$ employee is doing things haphazardly
+- *idle time indicator $\textemdash$* scanner downtime of $\ge 10$ minutes $\implies$ indicates employee is not doing their work
+- *latency under 10 minutes indicator* $\textemdash$ signal periods off scanning between 1 and 10 minutes
 
-5. Storage Limitation
+<br>
 
-#### Discussion: Amazon surveillance of workers
-French Data Protection Authority found that they violated several principles of the GDPR. They want to fine Amazon because they send a warning to Amazon that monitoring employees is unethical.
+Amazon may have historical data of their employees and thus they have some background information on how **indicators** can be **meaningful and relevant** in profiling workers.
+- from a regulator's POV, it does not comprehensively indicate employee performance
+- *costly to fight* against the government, but it does not mean that the company being charged fully agrees with the law.
+- interpretation of "lawful" is very ambiguous and unclear.
+##### 3. Failure to comply with obligation to provide information & transparency
+- Amazon only informed employees **in the warehouse**, while temporary workers and external workers were not properly informed about data collection $\implies$ right to be informed
+- violation of consent rights of data subjects (should inform everyone)
+##### 4. Failure to comply with obligation to ensure security of personal data
+- Poor Security Arrangements that does not reflect due diligence: use of weak passwords and shared accounts
 
-- **failure to comply with data minimization principles:** company does not need access to every detail of quality and productivity indicators.
-	- company can be limited if agencies always argue that it violates data minimization.
-	- very debatable, since granular data collection can be necessary to improve efficiency and managing the employees $\implies$ challenging to quantitatively evaluate this 
+On paper, GDPR rights seem easy to implement, but this is hard in practice.
+### GDPR Representative
+If deemed to be a **data controller**, then need to assign a **representative** (per GDPR Art. 27).
+- representative is a person in the EU who is designated by the company that represents then w.r.t. obligations under GDPR.
+	- personal data is processed in relation data subjects for $\textemdash$ provision of goods and services or monitoring them.
+#### Challenges in Cross-Jurisdiction Rulings
+- since Clearview AI has no person in the EU, then we *cannot effectively implement* and enforce GDPR on the company
+#### Discussion: Applying GDPR to TraceTogether token
+Recording of movement to more effectively manage contact tracing efforts in Singapore.
+- TT data used by law enforcement for criminal investigations $\implies$ result in trust issues among the public.
+- this is considered as a *public incident* that the government needs to carefully manage.
+###### Violation of GDPR Purpose Limitation
+- data is only used for public health issues, without re-collecting consent for **other purposes** such as *criminal activity tracking and investigations*.
+- we can argue that this repurposing is **not very lawful** to a certain extent even though it may be a *"public task"*.
+	- consent and contracts are important at the point of collecting the data.
+	- if said outright that movement data is used for criminal tracking, then the **effectiveness will be decreased** (i.e. data can be manipulated)
+	- need to consider trade-offs between public safety and citizen's rights.
 
-- **failure to ensure lawful data processing:**
-	- stow machine gun indicator: if employee scans items too quickly
-	- idle time: scanner downtime
-	- latency under 10 minutes
-	- Amazon has historical data and thus they have some background information on how the indicators can be meaningful in profiling workers.
-		- from a regulator's POV, it may seem that it does not comprehensively indicate performance
-		- costly to fight against the government, but it does not mean that they fully agree with the law.
+- at a legal level, possible to include this purpose in the fine print, but this brings about new ethical concerns as well.
+###### Best practice approach
+We should try to uphold consent as much as possible.
+- culture and norm in Europe is different (can become a more severe public event).
+- in China, there won't be a fuss about this as they know that the govt prioritizes public safety over individual privacy rights.
+#### Discussion: GoJek.SG
+Local ride hailing business in Singapore. GDPR does **not** apply to them.
 
-- **failure to comply with obligation to provide information & transparency**
-	- Amazon only informed employees in the warehouse, while temporary workers were not properly informed
-
-- **failure to comply with obligation to ensure security of personal data**
-	- weak passwords and shared accounts
-
-On paper, rights seem easy to implement, but this is hard in practice.
-
-### Representative
-If deemed to be a data controller, then need to assign a representative.
-- since they have no person in the EU, then we cannot effectively implement and enforce the GDPR on Clearview AI.
-- how to effectively have cross jurisdiction.
-
-#### Discussion: TraceTogether token
-Recording of movement to more effectively manage contact tracing efforts.
-- TT data used by law enforcement for criminal investigations.
-
-Violation of the purpose limitation principle of the GDPR
-- data is only used for public health issues, without recollecting consent for other purposes such as criminal tracking and criminal investigations.
-- not very lawful to a certain extent even though it may be for a "public task" reason.
-	- if said outright that it is used for criminal tracking, the effectiveness of this will be decreased (i.e. data can be manipulated)
-
-We should try to uphold consent, but in reality it is a dilemma.
-- culture and norm in Europe is different.
-- in China, there won't be a fuss as they know that the govt prioritize public safety over individual privacy rights.
-
-#### Discussion: GoJek
-Criteria: They do not need to continuously monitor EU citizens as part of their business.
-- GDPR does not apply to them as the business nature is different.
+Criteria: They **do not need** to **continuously monitor EU citizens** as part of their business.
+- GDPR *does not apply to them* as the business nature is different.
+- there may be some EU citizens using GoJek's service in Singapore temporarily.
 - does not matter if they do business or are located in the EU.
+$$
+\begin{align}
+\\\\\\
+\end{align}
+$$
+### Synthetic Data
+> [!note] Synthetic Data
+> **Synthetic Data** is a new privacy engineering technique that creates a "synthetic twin" of a real dataset, replacing all personal information with artificial values, while *preserving* key statitical properties.
+
+Can either be fully or partially synthetic (with inclusion of artificially generated data points).
 
 ## Local Data Governance Examples & Guidelines
 
-### Data Protection Trustmark Certification
+### Data Protection Trustmark Certification (DPTM)
+> [!note] Data Protection Trustmark 
+> **Data Protection Trustmark** is a voluntary enterprise-wide certification validating data protection practices. It certifies organizations who have robust data protection practices to ensure citizen's personal data are adequately safeguarded.
+> - developed by PDPC and IMDA
+#### Properties
+ - allows orgs to demonstrate compliance with PDPA and IM8 Personal Data Protection Policies & Standards.
+ - orgs with ISO/IEC 27001 (Infosec Management) and 27701 (PIMS) may find it easier to attain the DPTM $\implies$ shares some form of alignment
+
+#### Checklist
+1. Governance and Transparency
+	- roles and responsibilities
+	- establishment of data protection policies and practices
+	- monitoring compliance & review of policies and practices
+	- processes for handling queries, complaints and special requests
+	- identification, assessment and addressing data protection risks
+	- managing data breaches
+	- accountability
+	- internal communication and training
+
+2. Management of Personal Data
+	- determining appropriate purpose
+	- appropriate notification, consent, use, disclosure
+	- exceptions that can be made
+	- overseas transfer
+
+3. Care of Personal Data
+	- appropriate protection, retention, disposal
+	- working with third parties
+	- accuracy and completeness
+
+4. Safeguarding Individual Rights
+	- withdrawal of consent
+	- access rights
+	- provisions for corrections
+#### Discussion: NUS Data Governance Model
+Three levels hierarchy
+- Data Governance and Management Steering Committee
+- Data Governance Team (Stakeholders from NUS IT, Compliance and other Data Governance Teams)
+- Business (Data Stewards, Data Manager Leads/Managers) and IT (Data Custodians)
+
+$$
+\begin{align}
+\\\\
+\end{align}
+$$
+#### Discussion: NUS Data Management
+Refer to NUS Data Management Policy. Has six principles:
+- shared responsibility
+- confidentiality (data classification)
+- single source of truth (collection and storage)
+- need to know
+- need to keep (retention and disposal)
+- security (data protection)
+#### Discussion: IBM Data Governance
+![IBM-data-governance-models|650](../assets/IBM-data-governance-models.png)
+
+Data Governance Maturity model is a useful way to measure the effectiveness of org's data governance efforts
+- areas of weaknesses (i.e. lower maturity) are identified and then remediated.
+
+
