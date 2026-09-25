@@ -11,7 +11,7 @@ An economic theory. Basically talks about how everyone is self interested, with 
 - **agents** $\textemdash$ employees
 ![agency-theory|250](../assets/agency-theory.png)
 #### Problems arising from self-interest
-Two problems arise: the agency and risk sharing problems.
+Two problems arise: the *agency* and *risk sharing* problems.
 
 > [!note] Agency Problem
 > The **agency problem** occurs when the desires or *goals* of the principal and the agent *conflict*. 
@@ -30,7 +30,7 @@ Company tries to come up with effective governance mechanism that is ***cost eff
 > [!note] Risk Sharing
 > **Risk sharing** arises when the principal and agent have *different attitudes towards risk*.
 > - each side wishes to ship the risk off to the other party when they collaborate with each other.
-> - Need to ensure that risk is shared in some way such that both parties are *comfortable and accept it.*
+> - Need to design systems to ensure that risk is *shared in some way* such that both parties are **comfortable and can accept it.**
 #### Discussion $\textemdash$ Amazon warehouse employee surveillance
 In France, Amazon logistic hubs have sensors installed on hand-held devices to record movement activity of employees to **increase productivity** and **reduce errors** (i.e. a control mechanism).
 
@@ -50,7 +50,7 @@ Amazon recently come up with **wearable trackers** in June 2026, which is curren
 	- check-in and labour-hours data for *indirect support roles* (i.e. security guards, equipment maintenance, safety coordination etc.) $\implies$ don't have good quantitative metrics to monitor them.
 	- easy to measure employees working on assembly lines (i.e. use metrics like how many parcels)
 
-**Mixed opinions** on whether to support this program
+**Mixed opinions** on whether to support this program.
 - ✅ if there are some ways to monitor users, the worker's performance will be more visible and potentially can be improved.
 - ❌ implementing and maintaining such programs can be costly (i.e. need to purchase hardware, software and support) $\implies$ might be better to just use the budget for increasing their salaries
 - ❌ privacy, legal and ethical POV: this is a **controversial issue** (no one has a clear understanding on what are the rights of employees as humans)
@@ -73,6 +73,9 @@ Which one we use *depends on the context*, since the measuring the output of emp
 ### Governance viewpoints
 Answering the question: **whose interests** corporate governance should serve.
 - relating to governance, companies need to take certain viewpoints depending on their context.
+
+How we view governance can be determined by both the **company's views** as well as the **legal environment and social norms**
+- more friendly towards shareholders or stakeholders?
 #### Shareholder-centric
 Primary responsibility of the corporation is to **maximise shareholder wealth**. Ultimate goal is to serve the shareholders.
 - Shareholders can sue companies if their interests abused.
@@ -84,9 +87,9 @@ Obligations towards constituents. Constituents have **equal importance** to *sha
 - Germany and many European countries support this approach as they are more social community driven.
 	- for German Boards, at least one director is a *labour union representative* (ties in to two-tiered boards in Germany).
 #### Singapore
-Singapore's viewpoint is in **somewhere between** shareholder-centric and stakeholder-centric.
-- when economic development is more important, then shareholder-centric approach may be favours
-- post-development, then a stakeholder-centric approach can be adopted
+Singapore's viewpoint is in **somewhere between** *shareholder-centric* and *stakeholder-centric*.
+- when economic development was more important, then shareholder-centric approach was favoured
+- post-development, then the government tried to shift the attitude to be more stakeholder-centric approach, with more emphasis of employee rights and ESG etc.
 #### Application to Amazon Right Station Link programme
 If we are more aligned to shareholder centric approach, then we will not support it.
 
@@ -109,6 +112,9 @@ Anthropic's Governance Philosophy
 - Anthropic’s governance encourages leaders to prioritize **safety and catastrophic-risk prevention**, rather than simply rushing products to market or maximizing profit.
 	- try to control external impact as much as possible in their governance decisions.
 - since this is explicitly stated, then shareholders technically cannot sue them $\implies$ adopting a different governance approach
+
+> [!quote] Learning Points
+> Need to examine the **context and nature** of the organization before determining which kind of approach (shareholder or stakeholder-centric) is used.
 ## Governance, Risk & Compliance
 > [!tip] GRC
 > **GRC** is an integrated approach to *Governance, Risk Management & Compliance* activities.
@@ -144,14 +150,13 @@ Not always, it is business context-dependent.
 - depends on whether we are taking the perspective of a business owner or an employee.
 - in general, it does not (competition is something we might want to intentionally nurture).
 ##### Design of WeChat
-WeChat has many features not available in other applications.
+WeChat has many features **not available** in other applications.
 - Chinese firms have been *widely seem as imitative* (of products in the market), but this doesn't apply to WeChat, which is a fresh and novel idea.
 
 Tencent Group intentionally hosted the *intra-firm competition* to **encourage innovation**.
 - intentionally setup multiple teams in the organization and see which one produces the winning product.
 - from a governance POV, one could argue that it is a **waste of monetary resources**, but duplication is a *secondary concern*.
-	- this approach was **aligned with their context** and **highly rewarding** as the success rate of such projects are increased.
-	- reward for the winning team was tremendous
+	- this approach was **aligned with their context** and **highly rewarding** as the success rate of such projects are increased $\implies$ can be a **smart move** by Tencent to do so.
 ##### Google vs Apple teams
 **Google** $\textemdash$ encourages intra-firm competition.
 - multiple sub-teams doing the same thing, which make it very competitive for employees (could be very stressful as well).
@@ -219,12 +224,14 @@ Help to serve the functions of advisory and oversight. Some "default" committees
 	- Nominating and Governance Committees are commonly combined.
 5. **Risk Management Committee** $\textemdash$ oversight of risk management in the organization.
 
+![board-committees-enhanced|450](../assets/board-committees-enhanced.png)
+
 Organizations have the flexibility to create *additional committees* based on their own contexts. 
 6. **Culture and Sustainability (ESG)** and **Board Risk Committee** at Standard Chartered Bank
 7. **Credit Review Committee** and **Employees' Share Scheme Committee** at Maybank $\textemdash$ reviewing shares allocated to employees
 8. **Cybersecurity Committee** $\textemdash$ oversight into cybersecurity functions and posture
-	- Board size is probably limited (i.e. 8 to 12 people), but Zoom requires this after they were *hit by a cyber incidents and fined by FTC*
-	- video-conferencing services are not very secure.
+	- Board size is probably limited (i.e. 8 to 12 people), but Zoom requires this after they were *hit by a cyber incidents and fined by FTC* $\implies$ demonstrating commitment to better governance of the organization.
+	- video-conferencing services are inherently not very secure.
 	- Other pure cyber companies like CrowdStrike may not have their own cybersecurity committee.
 
 > [!warning] Remark: CEO as Chairman of the Board
@@ -257,83 +264,177 @@ Organizations have the flexibility to create *additional committees* based on th
 - Previously, Buffet was both the CEO and the Chairman of the Board.
 ## 3 Lines of Defence Model (3LoD)
 When setting **control mechanisms** to govern employee's behaviour, there are accepted models and one example is 3LoD.
-- in reality, we can be more flexible when implementing the 3LoD model
-	- i.e. by having five levels instead $\implies$ as long as we can justify it.
-	- we should at the minimum implement these three level as removing levels can be difficult to justify.
 
 > [!tip] Lines of Defence
-> The main purpose of the lines of defence is to protect the organization against risk and failure.
+> The main purpose of the lines of defence is to **protect** the organization **against risk and failure**.
+> 
+> ![three-lines-of-defence-enhanced|420](../assets/three-lines-of-defence-enhanced.png)
 
-3LoD model applies to all organizations in general, not just banks. 
+3LoD model applies to **all organizations** and not just banks. 
+- By default, if one's business has arrangements that line up with 3LoD, then it can be argued that the organization follows the 3LoD model.
+- *Can be more flexible* when implementing the model (i.e. having five levels, as long as **justifiable**).
+	- should minimally implement three levels as removing levels is problematic and difficult to justify.
+	- depends on business context, i.e. Banks vs Research company like Morderna
+#### First level: Business Units (LOD-1)
+Functions that own the risk.
+- frontline workers in business units handling the daily operations of the company.
+- responsible for **identifying** and **managing** *operational risk* in products, activities process and systems under its care.
+- should identify, assess and **report risks** to head of business and COO.
+#### Second level: Risk Management & Compliance Function (LOD-2)
+Centralized compliance and risk management functions to oversee risk.
+- **key activity of RM:** examining and monitoring the business unit to ensure activities are aligned with the organization's risk appetite
+	- regularly audit whether individual business units are doing things properly (sometimes BU staff may do things that don't align with risk policy)
+	- done by checking BU's inputs and outputs from risk management and reporting systems.
+- responsible for developing organization's risk management framework and risk reporting to senior management and BoD.
+- **key activity of compliance function:** ensure that relevant laws and regulations are not violated and protect against compliance failures.
+#### Third level: Internal Audit (LOD-3)
+Independent review to audit and ensure the work is done and to **provide independent assurance**.
+- auditing of business units and the compliance/RM functions as well.
+- evaluate if risk management framework meets organizational needs and regulatory expectations.
+- give inputs to external audit firms, which usually rely on internal audit findings.
+###### Independence
+- for the audit function, we can use internal employees to audit ourselves, so long as we can guarantee that they are **truly independent**
+	- need to ensure that audit is able to detect and handle issues and problems with employee's conduct
 
-By default, if one's business has arrangements that line up with 3LoD, then it can be argued that the organization follows the 3LoD model.
-#### First level: Business Units
-Functions that own the risk and are dealing with the daily activities of the organization.
-- responsible for identifying and managing operational risk
-#### Second level: Risk Management & Compliance function
-Centralized compliance and risk management office.
-- examining and monitoring the business unit to ensure activities are aligned with the organization's risk appetite
-- regularly audit whether individual business units are doing this properly
-#### Third level: Internal Audit
-Independent audit function to audit the work done to provide independent assurance.
-- should provide views of the adequacies of risk management
-- for the audit function, we can use our own employees to audit ourselves, so long as we can guarantee
-	- it is truly independent
-	- there may be legal repercussions when there are compliance lapses and the auditing is done internally, during incidents to defend one's liability
-
-- another way is to engage external auditors who are truly independent
+- there may be **legal repercussions** when there are **compliance lapses** and auditing is done internally $\implies$ difficult to defend liability in court
+	- another way is to engage external auditors who are truly independent.
+	- lower level details (fully internal/fully external/hybrid is dependent on companies themselves).
 #### Discussion: OCBC
-Have defined their three lines of defence.
+OCBC has defined their 3LoD in their 2023 annual report.
+- at business unit, RM/compliance and internal audit levels, they have the appropriate controls and reporting lines set up.
 
+![three-lines-risk-governance-enhanced|550](../assets/three-lines-risk-governance-enhanced.png)
 ## Role of the Compliance Department
 Responsibilities, challenges and potential entrepreneurship opportunities to use technology.
-- compliance department often sits at Level 2 of the 3LoD model
+- compliance department **often sits at Level 2** of the 3LoD model
 
-> [!example] Roles of the Compliance Department
-> 1. **Compliance Advisory** for business operations $\textemdash$ we would expect some individuals from various backgrounds including legal, data protection, cybersecurity and ecommerce transactions
-> 	- organizations (SMEs) may not have the financial resources to have a dedicated team to do this (issues arise due to lack of understanding of legal requirements)
-> 	- $\exists$ platforms to do some matching of what SMEs can comply with regulations $\implies$ RegTech
-> 	- legal-related LLM can be considered as some form of RegTech $\textemdash$ possibility of misguiding SMEs
+> [!tip] Roles of the Compliance Department
+> 1. Track, collate and analyse laws, regulations and regulatory environment 
+> 	- identify applicable laws and regulations to an organization on an ongoing basis
+> 	- for new/upcoming laws, identify risks and opportunities
 > <br>
-> 2. **Compliance Collaboration** $\textemdash$ ensure all departments collaborate and are aware of the necessary compliance risks.*Methods can include:*
-> 	- ensure buy-in from business units
+> 2. Identify compliance risks
+> 	- map out obligations of relevant laws, regulations and standards in a compliance register
+> 	- define risks associated with noncompliance
 > <br>
-> 3. **Compliance Enforcement**
+> 3. Communicate risk & opportunities through ongoing training and other channels
+> <br> 
+> 4. Prevent and deter compliance risks by designing and implementing effective control framework
+> <br>
+> 5. Detect, monitor and mitigate compliance risks
+> <br>
+> 6. Prepare effective reporting mechanisms
+> 	- content, audience, frequency
+> <br>
+> 7. Resolve compliance breaches
+> <br>
+> 8. Regulatory interaction framework
+> 	- specify 5W1H on interacting with regulators, customers and suppliers
+### Expectations of the Compliance Department
+#### 1. Compliance Advisory for business operations 
+- provision of **in-house advice** for **interpreting regulations**, i.e. expect individuals from various backgrounds including legal, data protection, cybersecurity and ecommerce transactions
+- SMEs may not have the *financial resources and budget* to have a **dedicated team** $\textemdash$ issues arise due to lack of understanding of legal requirements
+	- gives rise to more tech solutioning, like platforms to match SMEs with provision of such services
+	- there is a **possibility of misguiding the SMEs** since regulations have some room for interpretation.
+		- LLMs for providing legal advice can be considered as a subgroup of RegTech that can benefit SMEs
+#### 2. Compliance Collaboration 
+- Hold workshops with key stakeholders from affected BUs to ensure awareness of compliance risks or new regulations
+	- ensure buy-in from business units
+	- categorize criticality of compliance requirements $\implies$ help design systems, controls and monitoring mechanisms.
 
+- Conduct training when new laws are introduced and when there are changes (periodically)
+
+- Support BUs compliance with the relevant internal and external laws and regulations (when there are doubts or complaints about the changes).
+
+- Communication with external stakeholders (i.e. regulators, industry bodies)
+#### 3. Compliance Enforcement
+Enforcing compliance within the organization.
 ## Regulatory Technology
-Since laws and regulations evolve constantly, RegTech allows us to facilitate work and help businesses keep up to date with their obligations.
+There are lots of changes regarding compliance requirements (i.e. data privacy, cybersecurity and know your customer/fraud detection).
+
+Since laws and regulations evolve constantly, RegTech allows us to facilitate work and help businesses to keep up to date with their obligations.
+- adopting cloud technology
+- data management challenges
+- need for tech-driven solutions
+### GRC Technology Foundational Elements
+Companies wish to have Integrated Control Libraries for controlling bigger business units.
+> [!tip] Integrated Control Libraries
+> **Integrated Control Libraries** enable for increase utilization of contexts such as controls, policies, procedures, loss events, threats, vulnerabilities, risks, assets, regulations, key risk metrics (KRI) and questionnaires.
+#### Important Components
+1. **Control and Risk Data** $\textemdash$ data about potential threats and impact, together with safeguards used and effectiveness of safeguards in managing risks.
+2. **Asset Data** $\textemdash$ need to be able to link assets to risks and controls to provide bigger benefits to many GRC solutions through automation (use of interfaces).
+3. **Risk Management Methodology**
+	- for establishing consistent risk definitions to enable smoother integration
+	- understanding and documenting risk criteria required via:
+		- use of qualitative / quantitative approach
+		- levels and definitions of each level
+		- risk tolerance threshold
+		- metrics to estimate risks (i.e. sensitivity, impact, likelihood etc.)
+
 #### Example: ServiceNow Cloud Platform
-- helps companies to identify pressing issues relating to compliance.
+ServiceNow was previously just a CRM platform. 
 
+This cloud platform helps companies to identify pressing issues relating to **compliance** (facilitating the solving of GRC platforms).
+- **policy and compliance**
+- **regulatory change**
+- **digital and technology risks:** information related to digital assets
+- **third party vendor risks:** highlight loopholes, supply chain risks etc.
+- capability to develop organization's own modules depending on their needs.
+
+Can relate this to project: what are the pain points and how to address them using technology.
 #### Example: MaNaDr Clinic telemedicine
-Telemedicine promoted by MOH during COVID, due to convenience and ease of operations.
+Telemedicine was promoted by MOH during COVID for its **convenience** and ease of operations.
+- But MOH received complaints about a lot of MCs being issued by MaNaDr, with the ethics of doctors on the platform with huge doubt $\implies$ participating in unethical practices.
+##### Red flags
+- very **short teleconsultations** sessions with one minute or less (some spanning a few seconds)
+- **issuance of multiple MCs** to some patients over a **short period of time**
+- **questionable and poor documentation**
+	- some patient case notes and diagnosis don't match the short duration of the tele-consult
+	- other patient notes extremely brief
+##### Consequences for MaNaDr
+MOH **revoked their license** for the provision of outpatient medical services and penalties for doctors (i.e. telemedicine license was revoked).
+- five of the 13 doctors left the public sectors
+- seven of the remaining were dismissed.
+- one remaining doctor subject to disciplinary action
+##### Potential GRC Issues
+Front-line doctors didn't know about or didn't follow the SOPs.
+- **internal controls** should be *as specific as possible* to prevent such pitfalls and non-compliances(i.e. how long consultations should be and the level of detail for patient case notes)
+- lack of **effective internal oversight** and **controls.**
 
-MOH received reports about receiving a lot of MCs from MaNaDr.
-- level of ethics of doctors is with huge doubt.
+There may not even have a *Level 2 office* for MaNaDr addressing 3LoD
+- need to **train and inform** the doctors about the consequences, legal and business risks.
+- MaNaDr is an SME, so they *may not have a resources to set up* such a defence such as having a dedicated office to manage this (i.e. no more bandwidth to regulate the business unit)
+	- internal team knows that there are issues in their practice $\implies$ relates to the **agency problem** (more commission for front-line workers, KPIs hit for managers and senior leaders)
 
-Front-line doctors don't know the SOPs that are out there.
-- internal controls should be as specific as possible.
-- may not even have a Level 2 office (out of bandwidth to regulate the business unit)
+**No auditor** to audit the actions of the doctors.
+- even if there is an audit function, the enforcement or disciplinary actions are not actually being carried out.
 
-**Red flags**
-- short teleconsultations sessions $\textemdash$ one minute or less
-- issuance of multiple MCs over a short period of time
-- questionable and poor documentation (not a lot written in the necessary documentation)
+Can also **blame MOH partially** as the regulations on tele-consults were not robust and stringent enough back then.
+- telemedicine is relatively new, there isn't many rules $\implies$ there is pragmatic misconduct on MOH's end.
+
+Even for NUS SoC, the number of MCs from MaNaDr was also suspicious
 ##### Recommendations for regulating MaNaDr
-- dashboard to monitor trends in key metrics such as time taken for tele-consultation sessions and documentation about patient diagnosis.
+###### 1. Monitoring Dashboard 
+Display trends in key metrics such as:
+- time taken for tele-consultation sessions
+- documentation made for patient diagnosis and condition.
+###### 2. Anonymised submission of operational metrics
+- submitted operational to regulatory bodies for review $\implies$ more proactive approach rather than only receiving complaints and audits after the incidents
+###### 3. AI transcription of the teleconsultations
+- AI transcription is **generally allowed**, but regulatory restrictions may or may not allow for this, due to *patient confidentiality and privacy concerns*
+- one of the pain points of doctors is having to write down the diagnosis (already adopted at some local hospitals)
+- **video-recording** the patients interactions is **not allowed**
+- use behaviour-based controls to monitor and auditing of tele-consults.
+###### 4. Red teaming approach 
+- whereby auditors or investigators pose as patients so that they can understand the on-the-ground situations and catch offending clinics
 
-- require anonymised submission of operational metrics to regulatory bodies
+> [!fail] Unsatisfactory Answers
+> - *Limiting number of MCs* that can be issued during a set time period (i.e. a month): hardcoding a limit is not very good, it is better to check with experts for the edge cases.
+> - Setting *minimum requirements* for consultation length $\implies$ frontline doctors can find some way to bypass them
+> - *Video recordings* or recording consultation sessions.
+> - *Centralized SupTech platform* 
+> 	- suits critical cases like organ donation but may be **unsuitable for telemedicine** because it *increases regulators’ risk and monitoring workload* (w.r.t. self-interest), while clinics may resist sharing raw, uncleaned data with the regulator.
 
-- have AI transcribe the tele-consultation and monitor the conversations
-	- but regulatory restrictions may not allow for this
-	- one of the pain points of doctors is having to write down the diagnosis (adopted at local hospitals)
-	- video-recording the patients interactions is not allowed, while AI transcription is still allowed.
-	- use behaviour-based controls to monitor and audit tele-consults.
-	- red teaming approach whereby auditors pose as patients.
-
-- centralized platform is meant for more critical use cases such as organ donation
-	- risk may be shifted to the regulator side if we wish to implement supervisory technology (i.e. SupTech)
-	- would clinics be willing to share the raw data with the regulator?
-
-- ⚠️ recommendations need to be aligned to regulations and feasible.
-	- project: make sure all proposed features (in the prototype) have to be feasible and aligned to the local legal context
+> [!warning] Remark
+> Recommendations needs to be **aligned to regulations and the regulatory environment**, **feasible to be implemented** at the same time.
+> - project solution: make sure all proposed features (in the prototype) have to be aligned to the local legal context
