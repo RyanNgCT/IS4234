@@ -1,22 +1,52 @@
 Learning about the Best Practices for Internal Controls.
 ## Basel Committee on Banking Supervision (BCBS) $\textemdash$ Governance Principles for Banks
-a.k.a. BCBS-d328
+### Background Information
+Members in the BCBS come together to decide on good governance principles for the banking sector.
 
-Members in the BCBS come together to decide on good governance principles for the banking sector
-- many are central banks or bank reserves
-	- for Singapore, MAS is a member
-	- for most ASEAN countries, there are involved and hence endorse the principles
-	- Malaysia is an observer, so it may not be actively participating in these discussions (still value to have their own regulations over ones of the BCBS)
+Many members are **central banks** or **bank reserves** (45 from 28 jurisdictions)
+- MAS Singapore is a member of the BCBS
+- for most ASEAN countries, they are involved in BCBS  $\implies$ endorse and recognize the principles proposed by the committee
+- *Malaysia* is an *observer*, so it may still participating in these discussions, but may not fully recognize the policy principles $\implies$ still value to have their own regulations over ones of the BCBS
 
-Need to ensure that audit committee is 100% independent (i.e. composed of independent or non-executive board members)
-- for the BoD, there are usually 10 people, with some seats reserved for the executive directors
-- for other committees, it is fine to have executive directors there because they can share insights with the relevant committee so that they perform more effectively.
-## Committee of Sponsoring Organizations $\textemdash$ Internal Controls Framework (ICF)
-COSO is the de-facto framework used to meet the internal control law for the Sarbanes-Oxley Act, 2002 
+BCBS established a **series of international standards** for banking regulation including agreements on minimum capital adequacy requirements (i.e. Basel I, II and III accords) and principles for **enhancing** bank's **governance and compliance**.
+- adequacy requirements set by regulators to ensure banks have enough capital (i.e. cash and liquid assets) to absorb losses to lower risk of bank failure.
+- adequacy requirements help to achieve overall stability of financial systems.
+#### Example: Singapore Deposit Insurance Scheme
+Individuals can get insured for banks get bankrupted locally in Singapore.
+- banks need to set up insurance scheme for depositors
+- locally the cap is SGD 100k
+
+### BCBS Corporate Governance Principles BCBS-d328 (2015)
+Not just limited to banks or financial institutions.
+- **Principles relating to the Board Level Governance**
+	- Principle 1: Board’s overall responsibilities  
+	- Principle 2: Board qualifications and composition  
+	- Principle 3: Board’s own structure and practices  
+- **Principle relating to senior management**
+	- Principle 4: Senior management  
+	- Principle 5: Governance of group structures  
+- **Risk Management Principles**
+	- Principle 6: Risk management function  
+	- Principle 7: Risk identification, monitoring and controlling  
+	- Principle 8: Risk communication  
+- **Other Principles**
+	- Principle 9: Compliance  
+	- Principle 10: Internal audit  
+	- Principle 11: Compensation  
+	- Principle 12: Disclosure and transparency  
+	- Principle 13: The role of supervisors
+#### Board Composition
+Need to ensure that **audit committee is 100% independent** (i.e. composed of **independent** or **non-executive** board members)
+- for the BoD, there are usually 10 people, with certain seats reserved for executive directors.
+- for other committees, it is *fine to have executive directors* there because they can **share insights** with the relevant committee so that they **perform tasks more efficiently**.
+## Committee of Sponsoring Organizations $\textemdash$ Internal Controls Framework (COSO ICF)
+COSO is the de-facto framework used to **meet the internal control requirements** for the Sarbanes-Oxley Act, 2002 in the US.
 - SOX is for mandating certain practices in the financial record keeping and reporting for organizations.
 - heavily related to GRC
+
+COSO ICF is used for overall organizational governance.
 #### Application Scope
-Applies to companies that are publicly traded in the US (i.e. companies who are tarded on stock exchanges like NYSE or NASDAQ)
+Applies to companies that are publicly traded in the US (i.e. companies who are listed on stock exchanges like NYSE or NASDAQ)
 - applies also for subsidiaries fully owned by a public company.
 - also applies to foreign companies listed on US stock exchanges or those required to file reports with the US SEC
 	- i.e. GRAB, which is a local SG company, but needs to follow the SOX requirement
@@ -120,7 +150,7 @@ CEO and CFO needs to ensure due diligence in governing one's company
 Provide reasonable incentives for good conduct and performance.
 - avoid incentives for excessive risk taking (i.e. Barings Bank)
 ## Control Objectives for Information & Related Technology (COBIT)
-COBIT 2019 has 6 key governance principles.
+COBIT is used for IT governance and its 2019 iteration has *6 key governance principles*.
 1. Providing stakeholder value
 2. A holistic approach: all parties should work together (policy, culture and system level)
 3. Dynamic governance system: keep updating the frameworks as environment change (to keep pace)
@@ -130,7 +160,7 @@ COBIT 2019 has 6 key governance principles.
 
 Relationship between goals and objectives
 Stakeholder drivers and needs $\rightarrow$ Enterprise goals $\rightarrow$ Alignment goals $\rightarrow$  Governance and management objectives 
-#### Example
+#### Example: NUS IT
 NUS directly adopts COBIT framework
 - specify how NUS IT is governed and adopts COBIT
 #### Discussion: Ranking of 3 stakeholder groups
@@ -138,3 +168,9 @@ Jack Ma's perspective.
 - **Consumers** first because we serve them and they pay for our products and services
 - **Employees** second because they are family
 - **Investors** third because they are not always loyal
+
+## Other GRC Frameworks
+GRC Frameworks and Standards also exist from the following organizations:
+- International Organization for Standardization (ISO)
+- Information Technology Infrastructure Library (ITIL)
+- Open Compliance & Ethics Group (OCEG)
