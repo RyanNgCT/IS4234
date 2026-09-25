@@ -35,7 +35,7 @@ Governance is somewhat **really needed**, but it depends on how it is designed.
 Most students are reportedly *conditionally for* Governance.
 
 **Main Reasoning**
-People have **self-interest** and so everyone has their **own agendas and goals** regardless of position, so to some extent they are not trustworthy.
+People are **self-interesedt** and have their **own agendas and goals** regardless of position, so to some extent they are not trustworthy.
 - prioritize own interests over shareholder's ones (need to hold stakeholders accountable of their actions).
 - people are self-interested because it is a **survival instinct** (we want DNA to be passed down) $\implies$ everyone is fighting for finite resources.
 
@@ -77,7 +77,7 @@ Generally, the study observed that investors perceived well-governed countries t
 - cannot have the assumption that managers or leader have strong ethics and not that they will always think about stakeholders.
 $$
 \begin{align}
-\\\\\\
+\\
 \end{align}
 $$
 #### Debatable Governance Cases
@@ -121,7 +121,12 @@ SpaceX recently became public.
 - on governance, SpaceX received a low environmental, social and governance score of 3.2/10.
 - **high governance risk** as there is a great concentration of control among insiders (by Elon Musk), made the public have serious doubts
 
-*Concerns raised included:* (poor) share structure and limiting of shareholder rights, concentration of controls amongst insiders, potential conflict of interest, lack of board independence and renumeration oversight.
+*Concerns raised included:* **poor share structure** and **limiting of shareholder rights**, **concentration of control** amongst insiders (Elon), **potential conflict of interest, lack of board independence** and **renumeration oversight**.
+$$
+\begin{align}
+\\\\\\\\
+\end{align}
+$$
 ## Compliance
 > [!note] Compliance
 > **Compliance** is adhering to rules and regulations set out by government, industry watchdogs etc.
