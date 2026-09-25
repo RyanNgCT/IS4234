@@ -9,7 +9,7 @@ Corporate Governance is meant to address people who are *self interested* (comes
 An economic theory. Basically talks about how everyone is self interested, with two main actors:
 - **principals** $\textemdash$ employers or corporate owners
 - **agents** $\textemdash$ employees
-![agency-theory|250](../assets/agency-theory.png)
+![agency-theory|270](../assets/agency-theory.png)
 #### Problems arising from self-interest
 Two problems arise: the *agency* and *risk sharing* problems.
 
@@ -106,7 +106,7 @@ Anthropic is **not publicly listed** and they are a **public benefit corporation
 - For Anthropic, this means developing AI responsibly for **humanity’s long-term benefit**, even when deciding whether to release an AI system, while still considering shareholders.
 ##### Anthropic: Long-term Benefit Trust
 Anthropic's Governance Philosophy
-- their goal is to produce socially beneficial outcomes, based on non-market externalities.
+- their goal is to *produce socially beneficial outcomes*, based on non-market externalities.
 - AI can create major **positive and negative effects on society**.
 - Existing laws may not keep pace with rapid AI development and the problems associated with it.
 - Anthropic’s governance encourages leaders to prioritize **safety and catastrophic-risk prevention**, rather than simply rushing products to market or maximizing profit.
