@@ -9,7 +9,7 @@ Corporate Governance is meant to address people who are *self interested* (comes
 An economic theory. Basically talks about how everyone is self interested, with two main actors:
 - **principals** $\textemdash$ employers or corporate owners
 - **agents** $\textemdash$ employees
-![agency-theory|228](../assets/agency-theory.png)
+![agency-theory|250](../assets/agency-theory.png)
 #### Problems arising from self-interest
 Two problems arise: the agency and risk sharing problems.
 
@@ -72,6 +72,7 @@ Which one we use *depends on the context*, since the measuring the output of emp
 > - **More risk-averse principal** → prefer **outcome-based contracts**.
 ### Governance viewpoints
 Answering the question: **whose interests** corporate governance should serve.
+- relating to governance, companies need to take certain viewpoints depending on their context.
 #### Shareholder-centric
 Primary responsibility of the corporation is to **maximise shareholder wealth**. Ultimate goal is to serve the shareholders.
 - Shareholders can sue companies if their interests abused.
@@ -91,44 +92,82 @@ If we are more aligned to shareholder centric approach, then we will not support
 
 On the other hand, if we have better alignment to stakeholder centric approach, then we will be for the program to increase productivity, which ultimately leads to maximising shareholder value.
 #### Discussion: Anthropic and AI Safeguards
-US Government demanded that Anthropic drop AI safeguards in their contracts.
-- reject the idea of their tools being used mass surveillance programs, which are highly debatable.
+US Government demanded that Anthropic **drop AI safeguards** in their contracts.
+- Anthropic reject the idea of their tools being used mass surveillance programs, which are highly debatable.
 - Pentagon labelled Anthropic as an incredible and unreliable service provider $\implies$ financial penalty is high
-	- shareholders can sue Anthropic because they are not making decisions that support maximising shareholder value.
-### Governance, Risk & Compliance
-GRC is an integrated approach to Governance, Risk Management & Compliance activities.
-- closely integrated with each other.
+	- shareholders can sue Anthropic because they are making decisions not aligned with maximising shareholder value (shareholder's interests).
 
-Good Governance is where there is an effective oversight.
+Anthropic is **not publicly listed** and they are a **public benefit corporation** in Delaware.
+- Delaware corporate law permits the directors in the company to balance *financial interests of stakeholders*, its *public benefit mission* and the *interests of people affected by the company* (i.e. AI consumers).
+	- Delaware corporate law is more socially driven in that sense.
+- For Anthropic, this means developing AI responsibly for **humanity’s long-term benefit**, even when deciding whether to release an AI system, while still considering shareholders.
+##### Anthropic: Long-term Benefit Trust
+Anthropic's Governance Philosophy
+- their goal is to produce socially beneficial outcomes, based on non-market externalities.
+- AI can create major **positive and negative effects on society**.
+- Existing laws may not keep pace with rapid AI development and the problems associated with it.
+- Anthropic’s governance encourages leaders to prioritize **safety and catastrophic-risk prevention**, rather than simply rushing products to market or maximizing profit.
+	- try to control external impact as much as possible in their governance decisions.
+- since this is explicitly stated, then shareholders technically cannot sue them $\implies$ adopting a different governance approach
+## Governance, Risk & Compliance
+> [!tip] GRC
+> **GRC** is an integrated approach to *Governance, Risk Management & Compliance* activities.
+> - concepts are closely integrated with each other.
+
+> [!note] Governance
+> **Governance** is the combination of plans, policies, procedures, structures and processes to direct the company in order to achieve its objectives reliably.
+
+Governance also deals with **risk management** $\implies$ how risk can be decreased to a suitable level of comfort (i.e. regulatory risks).
+
+Compliance can affect control mechanisms and risk management as well.
+### Aspects of Governance
+
+| Aspect               | Description                                                                   | Example                                                      |
+| -------------------- | ----------------------------------------------------------------------------- | ------------------------------------------------------------ |
+| **Goals/Objectives** | Results the organization aims to achieve (a.k.a. goals)                       | Increase annual sales by 20%                                 |
+| **Plans**            | Formulation of strategies and action plans for achieving organizational goals | Sales expansion plan                                         |
+| **Policies**         | Rules that guide decisions and behaviour in the organization                  | Risk management policy; acceptable-use policy                |
+| **Procedures**       | Documented steps for performing a business activity                           | HR procedure for hiring an employee                          |
+| **Structure**        | How employees are grouped by authority and workflows                          | Grouping by function (*finance/HR*), region, or product line |
+| **Process**          | Connected activities used to achieve a business outcome                       | Procurement process                                          |
+### Good Governance
+Good Governance is where there is **effective oversight**.
 - how we evaluate good governance is still context based.
+- properties include: integration of risk and control activities, integrated and quality information, integrated reporting.
+### Poor Governance
+- **lack of visibility** $\textemdash$ focus on local area problems and interests
+- **duplication of work** $\textemdash$ resources are wasted because we are not aware of the work of other departments.
+- **organization and functional silos** $\textemdash$ different departments have limited coordination and communication
+- Others include: complexity, fragmentation, high costs, wasted information.
+#### Discussion $\textemdash$ Good governance require eliminating overlapping projects?
+Not always, it is business context-dependent.
+- depends on whether we are taking the perspective of a business owner or an employee.
+- in general, it does not (competition is something we might want to intentionally nurture).
+##### Design of WeChat
+WeChat has many features not available in other applications.
+- Chinese firms have been *widely seem as imitative* (of products in the market), but this doesn't apply to WeChat, which is a fresh and novel idea.
 
-Poor Governance is where there is a lack of visibility and duplication of work.
-- properties include: silos, complexity, fragmentation, high costs and wasted information.
-#### Discussion $\textemdash$ does good governance require eliminating overlapping projects
-- not always, it is context-dependent.
-- usually it is no.
-#### Discussion $\textemdash$ Design of WeChat
-- WeChat has many features not available in other applications.
-- Chinese firms have been widely seem as imitative, but this doesn't apply to WeChat (which is a fresh idea).
-- intentionally hosting the intrafirm competition to encourage innovation
-	- intentionally setup multiple teams in the organization because this is the best way
-	- duplication is a secondary concern
-	- from a governance POV, one could argue that it is a waste of monetary resources
+Tencent Group intentionally hosted the *intra-firm competition* to **encourage innovation**.
+- intentionally setup multiple teams in the organization and see which one produces the winning product.
+- from a governance POV, one could argue that it is a **waste of monetary resources**, but duplication is a *secondary concern*.
+	- this approach was **aligned with their context** and **highly rewarding** as the success rate of such projects are increased.
+	- reward for the winning team was tremendous
+##### Google vs Apple teams
+**Google** $\textemdash$ encourages intra-firm competition.
+- multiple sub-teams doing the same thing, which make it very competitive for employees (could be very stressful as well).
+- organization heavily encourage innovation.
 
-#### Discussion $\textemdash$ Google vs Apple teams
-Google
-- multiple teams doing the same thing
-- can argue that one makes it very competitive for employees
-
-Apple
-- do not want to create intrafirm competition within teams
-- believes that employees are the best at their roles
+**Apple** $\textemdash$ more hardware focused company, with a more vertical governance.
+- do not want intrafirm competition within teams to create unnecessary pressure amongst employees.
+- believes that employees are the **best at their roles**
 ## The Board of Directors and Organizational Structure
-Assuming a typical moderately sized organization, there are the following roles
-- Chairperson and Board of Directors: supervise all the other layers
-- C-suite to entry level staff are employees hired by shareholders to manage the company (i.e. they are agents)
+Assuming a typical moderately sized organization, there are the following roles:
+- **Chairperson and Board of Directors:** supervise all the other layers (i.e. the supervisory board)
+	- ensures that all employees are doing their work to serve shareholders
 
-Organizations are trying to make their structure as flat as possible.
+- **C-suite to entry level staff** are all employees hired by shareholders to manage the company (i.e. agents who are self-interested)
+
+Organizations are trying to make their structure as flat as possible in the modern workspace.
 ### Board Responsibilities
 The board is expected to provide advisory and oversight functions.
 - **Advisory:** consult with management regarding strategic and operational functions.
@@ -138,9 +177,9 @@ Theoretically, the shareholders choose their Board of Directors through AGMs.
 - individual shareholders usually don't know candidates for the BoD (so they just go with the flow)
 
 Expected to serve fiduciary duties.
-- duty of care: deliberate consideration and make decisions which are helpful to the org
-- duty of loyalty: rid conflict of interest and take care of the company not for their own benefit. Independence.
-- duty of candor: transparency in reporting to the relevant groups. Ensure that company fulfils disclosure requirements.
+- **duty of care:** deliberate consideration and make decisions which are helpful to the org
+- **duty of loyalty**: rid conflict of interest and take care of the company not for their own benefit. Independence.
+- **duty of candor:** transparency in reporting to the relevant groups. Ensure that company fulfils disclosure requirements.
 #### Discussion: Shareholder sues Intel Board
 Intel decided to grant a 10% equity stake to the US government.
 - share price increase recently could be due to the government's endorsement of the company (gaining more contracts)
