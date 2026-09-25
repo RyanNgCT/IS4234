@@ -48,14 +48,14 @@ As a result, we would *require a systematic mechanism* to monitor, control and r
 - there may be corruption in organization
 #### Benefits of Governance
 > [!success] Benefits of Governance
-> - increase in share value 
-> - increase predictability (i.e. reduced uncertainty) of business operations through lowering risks to acceptable levels
-> - protection from potential of civil/legal liability because of lack of information accuracy and due diligence conducted
-> - limited resource optimization
-> - assurance of effective policy and policy compliance
-> - firm foundation for efficient & effective risk management, process improvement and rapid incident response
-> - level of assurance that critical decisions are based on solid information
-> - accountability for safeguarding information during business critical activities (i.e. M&As, business process recovery and regulatory response)
+> - increase in **share value** 
+> - increase **predictability** (i.e. reduced uncertainty) of business operations through lowering risks to acceptable levels
+> - protection from ***potential civil/legal liability*** because of lack of information accuracy and due diligence conducted
+> - limited resource **optimization**
+> - **assurance** of effective policy and policy compliance
+> - **firm foundation** for efficient & effective risk management, process improvement and rapid incident response
+> - level of **assurance** that critical decisions are based on *solid information*
+> - **accountability** for safeguarding information during business critical activities (i.e. M&As, business process recovery and regulatory response)
 ### Corporate Governance & the Board
 Studies have been conducted to show the return of Good Governance (rewards).
 #### 2002 McKinsey & Co. study
@@ -66,7 +66,7 @@ Generally, the study observed that investors perceived well-governed countries t
 ## Defining Good Governance
 - all organizations are flawed, need to **understand the trade-offs** that are going on (using *one form of governance over another*, pros and cons of such approaches) based on the organization's contexts
 
-- no good answer, since it a difficult question to give a blanket answer.
+- no good answer, since it a difficult question to provide a blanket answer.
 #### Discussion: Institute for Advanced Scientific Studies (IHES)
 - Slogan: "A total freedom of research for outstanding researchers" $\textemdash$ no monitoring or governance system, has the highest level of freedom
 	- ensure the highest innovation possible with the least restrictions, which can also have benefits
@@ -79,7 +79,6 @@ Generally, the study observed that investors perceived well-governed countries t
 ###### ChatGPT ban in Italy
 - banned in Italy over privacy concerns after GPT was made publicly available.
 - decision is debatable and may not be very reasonable (not persuasive enough?)
-
 ###### Social Media Restrictions in Singapore
 - following the model of Australia, Canada and UK's stance on social media
 - ban on social media for under-18s, but how do we regulate this appropriately (expensive for regulation and enforcement?)
@@ -102,7 +101,7 @@ Sam Altman (OpenAI) accepted the deal with the Pentagon after it was turned down
 - Good governance often **restricts profit-driven business goals**.
 	- employees don't want these practices to slow down their work, inhibit innovation and create unnecessary workload for various stakeholders (which may get hated).
 
-- with new technological advancements, **no one knows how to handle it** since there often is no playbook that exists for new problems
+- With new technological advancements, **no one knows how to handle and properly govern novel technologies** since there often is no playbook that exists for new problems
 	- learning cost is making bad governance decisions
 	- relates to the SG social media ban case
 

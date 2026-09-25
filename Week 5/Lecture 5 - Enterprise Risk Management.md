@@ -54,8 +54,7 @@ Emphasis of J&J's Enterprise risk management ***guiding principles*** in their a
 
 - **clear prioritization** of risks to drive informed decision-making
 
-J&J customizes the classic 3LoD model to better suit their own needs.
-- layers and responsibilities are made clear
+J&J customizes the classic 3LoD model to better suit their own needs, with their **layers** and **responsibilities** made **clear**.
 
 ![J&J-customization-3LoD|650](../assets/J&J-customization-3LoD.png)
 
@@ -69,7 +68,7 @@ Risk management involves processes to discover and understand answers to questio
 	- risk interactions may be essential to find out which risks interact with each other.
 
 - ==*Evaluation:*== is the current level of risk acceptable?
-- *==Treatment:*== What is required to bring risk down to an acceptable level?
+- ==*Treatment*:== What is required to bring risk down to an acceptable level?
 ## Risk Identification
 Produces comprehensive lists of risks, organized by category and sub categories.
 - examples of categories include: financial, operational, strategic, compliance etc.
@@ -164,6 +163,11 @@ Risk is computed using the following formula.
 $$
 \boxed{\text{Risk} = \text{Impact} \times \text{Likelihood}}
 $$
+$$
+\begin{align}
+\\\\\\\\\\\\
+\end{align}
+$$
 ### Impact Scale
 For impact scales, they can be tailored according to company's requirements and needs.
 - at the end, we need to derive some impact (i.e. extreme, major or minor)
@@ -195,6 +199,11 @@ Referring to Chapter 2, part 3 of NUS IT Security policy, for NUS, **business im
 - infringement of privacy issues
 
 Organizations will care about a total different set of dimensions which concern their business.
+$$
+\begin{align}
+\\
+\end{align}
+$$
 ### Likelihood Scale
 Likelihood scale can be either in quantitative and qualitative formats as well.
 #### OCBC
@@ -204,7 +213,7 @@ Likelihood scale can be either in quantitative and qualitative formats as well.
 #### Qualitative Scale
 Alternatively, can indicate likelihood level based on qualitative approach
 - next step is to **combine with qualitative impact scale** to develop a heatmap indicating critical and lower risk
-![likelihood-qualitative-scale](../assets/likelihood-qualitative-scale.png)
+![likelihood-qualitative-scale|700](../assets/likelihood-qualitative-scale.png)
 ### Comparison of Qualitative vs Quantitative
 We can take on either approach based on the company's context, or take on a hybrid approach in the risk assessment.
 - we can generate good insights when using a qualitative way
@@ -264,16 +273,21 @@ $$
 \end{align}
 $$
 **Impact:** if the threat actually happens, then what is the loss incurred by the company based on a given asset.
+$$
+\begin{align}
+\\
+\end{align}
+$$
 ### Risk Assessment Interactions
-*Enterprise Risk Management* provides a **holistic view** into risks $\textemdash$ understanding both **individual risks** and the **interactions** between them.
+*Enterprise Risk Management* provides a **holistic view of risks**$\textemdash$ understanding **individual risks** and the **interactions** between them.
 - cannot analyse and model risks independently as they might be correlated.
 - can be modelled in qualitative or quantitative ways
 
 Need to **group related risks** and then subsequently analyse their interactions with each other.
 - Ways to show risk interactions include $\textemdash$ 
-	- risk interaction maps (least complex, simplest representation) 
-	- correlation matrices
-	- bow-tie diagrams (most complex, most rich in info)
+	- *risk interaction maps* (least complex, simplest representation) 
+	- *correlation matrices*
+	- *bow-tie diagrams* (most complex, most rich in info)
 #### Risk Interaction Maps
 Simplest form of graphical representation where same set of risks on both axes.
 - risk indicator usually indicated by an `X`
@@ -305,7 +319,7 @@ Enable us to develop the full picture of the risks (i.e. the event process) usin
 
 - **bow-tie:** combines fault trees and event trees
 
-![bow-tie-diagrams](../assets/bow-tie-diagrams.png)
+![bow-tie-diagrams|600](../assets/bow-tie-diagrams.png)
 Above terms can be used interchangeably with each other.
 ### Risk Prioritization
 Business can come up with their own metrics about what do they risk to prioritize.
@@ -400,27 +414,22 @@ OCBC has goodwill payout of $13.7 million to 790 phishing scams victims.
 - payouts are typically **not covered** by insurance
 	- less likely to address the root cause of the problem or remediate from the incidents
 ### MAS Technology Risk Management (TRM) Framework
-
 > [!note] MAS Technology Risk Management Guidelines 2021
 > **MAS TRM** is a set of best practices that provide financial institutions with guidance on the oversight of technology risk management, security practices and controls to address technology risks.
-
 ## Risk Documentation
-Regulators recommend companies to document risks.
-
-A risk scenario consists of the following parts:
-- Threat Event
-- Vulnerability
-- Asset
-- Consequence
+Regulators **recommend** companies to document the *risks to their assets*. A risk scenario consists of the following parts:
+- **Threat Event**
+- **Vulnerability**
+- **Asset**
+- **Consequence(s)**
 ```
 Malware (threat) installed on POS terminals (asset) with no white-list application installation rule applied (vulnerability), makes credit card data stolen (consequence).
 ```
 
-In addition also document:
+In addition also need to document the following:
 - identification date
 - existing measures and their effectiveness
-- current risk level
+- current risk level, residual risk level (after control is implemented)
 - treatment plan, containing the statement of applicability (SOA)
 - progress status
-- residual risk
-- risk owner
+- who is the risk owner

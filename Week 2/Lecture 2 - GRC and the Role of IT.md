@@ -1,48 +1,100 @@
 ## Corporate Governance
 > [!note] Corporate Governance
-> **Corporate Governance** is the *collection of control mechanisms* that an organization adopts to ***prevent or dissuade*** potentially *self-interested* managers from engaging in activities detrimental to the welfare of shareholders and stakeholders.
+> **Corporate Governance** is the collection of control mechanisms that an organization adopts to ***prevent or dissuade*** potentially *self-interested* managers from engaging in activities detrimental to the welfare of shareholders and stakeholders.
 
-- to address people who are self interested (comes from evolutionary theory)
-	- most of the time, people have competing goals (not aligned in the same direction)
-	- self-interest is required for survival, humans have been "hardcoded" in this way
-
+Corporate Governance is meant to address people who are *self interested* (comes from evolutionary theory)
+- most of the time, people have *competing goals*, which are not aligned in the same direction.
+- self-interest is required for survival, humans have been "hardcoded" in this way.
 ### Agency Theory
-An economic theory. Basically talks about how everyone is self interested, with two actors:
+An economic theory. Basically talks about how everyone is self interested, with two main actors:
 - **principals** $\textemdash$ employers or corporate owners
 - **agents** $\textemdash$ employees
 ![agency-theory|228](../assets/agency-theory.png)
 #### Problems arising from self-interest
-> [!note] Agency Problem
-> The **agency problem** occurs when the desires or goals of the principal and the agent conflict. 
-> 
-> It is difficult or expensive for the principal *to verify* what the agent is actually doing (correctly).
-> - worried about wating money, abusing resources, conducting fraud, misconduct etc.
+Two problems arise: the agency and risk sharing problems.
 
-Agency costs arise from the managing and supervising of employees (which increase as the firm grows in size).
-- company wants to come up with effective governance mechanism that is *cost effective*.
+> [!note] Agency Problem
+> The **agency problem** occurs when the desires or *goals* of the principal and the agent *conflict*. 
+> 
+> It is difficult or expensive for the principal *to verify* what the agent is actually doing correctly, or for their own interests.
+> - worried about wasting money, abusing resources, conducting fraud, misconduct etc.
+
+> [!note] Agency Costs 
+> **Agency Costs** arise from the managing and supervising of employees.
+> - hiring managers and using some form of technologies to manage and supervise their employees.
+> - this increases as the firm grows in size
+
+Company tries to come up with effective governance mechanism that is ***cost effective***.
+- this is the goal for organizations.
 
 > [!note] Risk Sharing
-> **Risk sharing** arises when the principal and agent have *different attitudes towards risk.*
-> - each side wishes to ship the risk off to the other party.
-> - how do we ensure that risk is shared in some way so that both parties are comfortable with it.
-#### Motivation
-- behaviour-based
-- outcome-based
-#### Viewpoints
-- shareholder-centric: most US states support this
-- stakeholder-centric: German / most European countries support this.
+> **Risk sharing** arises when the principal and agent have *different attitudes towards risk*.
+> - each side wishes to ship the risk off to the other party when they collaborate with each other.
+> - Need to ensure that risk is shared in some way such that both parties are *comfortable and accept it.*
+#### Discussion $\textemdash$ Amazon warehouse employee surveillance
+In France, Amazon logistic hubs have sensors installed on hand-held devices to record movement activity of employees to **increase productivity** and **reduce errors** (i.e. a control mechanism).
 
-Singapore's viewpoint is in between shareholder-centric and stakeholder-centric
+They **install sensors on hand-held devices** issued to warehouse employees. They use metrics below to make sense of the data collected:
+- if handheld device remains still for $\gt 10$ minutes $\implies$ indicates that employee is not working
+- if handheld device moves too quickly or there is a sharp movement (i.e. within $\sim 1.25$s) $\implies$ indicator of poor performance and higher likelihood of erroneous work.
+
+Amazon eventually was fined $\texteuro 32$ million in 2024 for **inappropriate use of surveillance** the the French Data Protection Authority, CNIL.
+- France regulators feel that this control mechanism is too intrusive, which violates fundamental value of respect.
+- the supervision of employees at this level is very debatable from an ethical standpoint.
+- regulator used an "excuse" to say that Amazon *does not have full rights to use and process* the data or that *Amazon's data security practices are flawed* $\implies$ use some "detour" methods to stop Amazon from doing so
+	- eventually, Amazon gave up this practice.
+##### Right Station Link device, 2026
+Amazon recently come up with **wearable trackers** in June 2026, which is current in testing stages
+- productivity is a core problem in Amazon's operations, so they came up with a new proposal.
+- efficiency opportunities lie in jobs that generate *little operational data*.
+	- check-in and labour-hours data for *indirect support roles* (i.e. security guards, equipment maintenance, safety coordination etc.) $\implies$ don't have good quantitative metrics to monitor them.
+	- easy to measure employees working on assembly lines (i.e. use metrics like how many parcels)
+
+**Mixed opinions** on whether to support this program
+- ✅ if there are some ways to monitor users, the worker's performance will be more visible and potentially can be improved.
+- ❌ implementing and maintaining such programs can be costly (i.e. need to purchase hardware, software and support) $\implies$ might be better to just use the budget for increasing their salaries
+- ❌ privacy, legal and ethical POV: this is a **controversial issue** (no one has a clear understanding on what are the rights of employees as humans)
+#### Motivation Schemes (Agency Theory)
+1. **behaviour-based contract** $\textemdash$ for Principals, they find that employee/agent's behaviour matters
+	- monitoring can be fine grained with new technologies.
+	- reward employees with "normal" salary for appropriate behaviours.
+
+2. **outcome-based contract** $\textemdash$ for Principals, they use outcome-based KPIs (nature of their work output and quality of the employees)
+	- they find that there is no need to supervise agents.
+	- employees can be rewarded with stock options.
+	- makes sense for *research institutes* like IHES (where there is self-motivation).
+
+Which one we use *depends on the context*, since the measuring the output of employees may or may not affect the outcome.
+
+> [!example] Example Propositions
+> - **More outcome uncertainty** → prefer **behaviour-based contracts**.
+> - **More risk-averse agent** → prefer **behaviour-based contracts**.
+> - **More risk-averse principal** → prefer **outcome-based contracts**.
+### Governance viewpoints
+Answering the question: **whose interests** corporate governance should serve.
+#### Shareholder-centric
+Primary responsibility of the corporation is to **maximise shareholder wealth**. Ultimate goal is to serve the shareholders.
+- Shareholders can sue companies if their interests abused.
+- Corporate management should do all they can to serve shareholder's interests.
+- most US states support this approach.
+#### Stakeholder-centric
+Obligations towards constituents. Constituents have **equal importance** to *shareholder returns*.
+- Stakeholder groups include employees, consumers, labour unions, suppliers and the general social community (where product has an impact on).
+- Germany and many European countries support this approach as they are more social community driven.
+	- for German Boards, at least one director is a *labour union representative* (ties in to two-tiered boards in Germany).
+#### Singapore
+Singapore's viewpoint is in **somewhere between** shareholder-centric and stakeholder-centric.
 - when economic development is more important, then shareholder-centric approach may be favours
 - post-development, then a stakeholder-centric approach can be adopted
+#### Application to Amazon Right Station Link programme
+If we are more aligned to shareholder centric approach, then we will not support it.
 
-##### Discussion $\textemdash$ Amazon warehouse employee surveillance
-In France, Amazon logistic hubs have sensors installed on hand-held devices to record the movement activity.
-- if handheld device remains still for $\gt 10$ minutes $\implies$ employee is not working
-- if handheld device moves too quickly or there is a sharp movement $\implies$ indicator of poor performance with higher likelihood of errors
-
-- have explicitly stated that they adopt a different shareholder approach (shareholders should have an understanding on the nature of their approach)
-
+On the other hand, if we have better alignment to stakeholder centric approach, then we will be for the program to increase productivity, which ultimately leads to maximising shareholder value.
+#### Discussion: Anthropic and AI Safeguards
+US Government demanded that Anthropic drop AI safeguards in their contracts.
+- reject the idea of their tools being used mass surveillance programs, which are highly debatable.
+- Pentagon labelled Anthropic as an incredible and unreliable service provider $\implies$ financial penalty is high
+	- shareholders can sue Anthropic because they are not making decisions that support maximising shareholder value.
 ### Governance, Risk & Compliance
 GRC is an integrated approach to Governance, Risk Management & Compliance activities.
 - closely integrated with each other.
@@ -52,10 +104,10 @@ Good Governance is where there is an effective oversight.
 
 Poor Governance is where there is a lack of visibility and duplication of work.
 - properties include: silos, complexity, fragmentation, high costs and wasted information.
-##### Discussion $\textemdash$ does good governance require eliminating overlapping projects
+#### Discussion $\textemdash$ does good governance require eliminating overlapping projects
 - not always, it is context-dependent.
 - usually it is no.
-##### Discussion $\textemdash$ design of WeChat
+#### Discussion $\textemdash$ Design of WeChat
 - WeChat has many features not available in other applications.
 - Chinese firms have been widely seem as imitative, but this doesn't apply to WeChat (which is a fresh idea).
 - intentionally hosting the intrafirm competition to encourage innovation
@@ -63,7 +115,7 @@ Poor Governance is where there is a lack of visibility and duplication of work.
 	- duplication is a secondary concern
 	- from a governance POV, one could argue that it is a waste of monetary resources
 
-##### Discussion $\textemdash$ Google vs Apple teams
+#### Discussion $\textemdash$ Google vs Apple teams
 Google
 - multiple teams doing the same thing
 - can argue that one makes it very competitive for employees
@@ -120,16 +172,15 @@ Board size is probably limited (i.e. 8 to 12 people)
 CEO can serve as the chairman of the board in the US and when the CEO is the founder.
 - if the CEO is not the founder, then it depends.
 - no $\textemdash$ high risk of fraud (Germany)
-
 #### Board Independence
 Composition of the Board
-- Chairperson: leads the board
-- Executive Directors: directors who hold management positions in the org such as the CEO
-- Non-executive directors: directors not involved in daily management (influential shareholders).
-- Independent directors: people without relationships that could materially interfere with their objective judgment.
-	- Independent directors are definitely non-executive, but non-executive directors $\not\implies$ independent directors
+- **Chairperson**: leads the board
+- **Executive Directors:** directors who hold management positions in the org such as the CEO
+- **Non-executive directors**: directors not involved in daily management (influential shareholders).
+- **Independent directors:** people without relationships that could materially interfere with their objective judgment.
+	- Independent directors are definitely non-executive, but non-executive directors $\centernot\implies$ independent directors
 ## 3 Lines of Defence Model (3LoD)
-When setting control mechanisms to govern people's behaviour, there are models that are accepted by mainstream practitioners, in which 3LoD is one of them.
+When setting **control mechanisms** to govern employee's behaviour, there are accepted models and one example is 3LoD.
 - in reality, we can be more flexible when implementing the 3LoD model
 	- i.e. by having five levels instead $\implies$ as long as we can justify it.
 	- we should at the minimum implement these three level as removing levels can be difficult to justify.
@@ -158,9 +209,9 @@ Independent audit function to audit the work done to provide independent assuran
 #### Discussion: OCBC
 Have defined their three lines of defence.
 
-## Role of the Compliance department
-Responsibilities, challenges and opportunities to use technology.
-- compliance department sits at Level 2 of the 3LoD model
+## Role of the Compliance Department
+Responsibilities, challenges and potential entrepreneurship opportunities to use technology.
+- compliance department often sits at Level 2 of the 3LoD model
 
 > [!example] Roles of the Compliance Department
 > 1. **Compliance Advisory** for business operations $\textemdash$ we would expect some individuals from various backgrounds including legal, data protection, cybersecurity and ecommerce transactions
