@@ -97,6 +97,11 @@ Different approaches each have their *pros and cons* from different perspectives
 Many laws and regulations take on a mixed or hybrid approach.
 - different parts are rule and principle-based.
 - other parts may be more outcome-based.
+$$
+\begin{align}
+\\\\\\
+\end{align}
+$$
 ##### 1. Rules-based
 Specifies clear guidance and information what organizations must or must not do. Is **specific** and **quantifiable** in nature.
 - not so much room for self interpretation, so may inhibit innovation more.
@@ -139,6 +144,11 @@ Establishes **broad-based standards** of responsible conduct, but still provides
 
 > [!success] Advantage of Outcome-based
 > - give a lot of room for practitioners to design based on their context and practice.
+$$
+\begin{align}
+\\\\\\\\\\
+\end{align}
+$$
 ## Compliance & Regulation Challenges
 ### Regulatory Environment
 #### 1. Regulatory lags and gaps
@@ -219,6 +229,11 @@ Some banks don't even have systems to record and archive important transactions.
 #### 3. Outdated analytical approaches
 Utilization and understanding of technologies keep improving.
 - outdated approaches can limit ability to comply with requirements.
+$$
+\begin{align}
+\\\\
+\end{align}
+$$
 ##### Example: individual / transaction-based analysis vs network based analysis.
 - checking or auditing in banks used to be done individually, which can be sort of ineffective at times.
 - However, banking activities and transactions is a network that involves multiple entities, so we require network-based analysis to detect fraud or financial crimes.
@@ -300,6 +315,11 @@ Services is more of retail and entertainment $\textemdash$ not essential.
 	- applicable to those with access to sensitive information from clients (i.e. penetration testing and managed SOC services)
 	- for services which are relatively mainstream in the market and have a high impact on the security landscape.
 
+$$
+\begin{align}
+\\\\\\\\
+\end{align}
+$$
 #### Cybersecurity Amendment Act 2024
 Key amendments include:
 1. *Updating of existing provisions* relating to CII cybersecurity

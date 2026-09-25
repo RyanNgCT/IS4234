@@ -241,6 +241,7 @@ Help to serve the functions of advisory and oversight. Some "default" committees
 
 ![board-committees-enhanced|480](../assets/board-committees-enhanced.png)
 <br>
+
 Organizations have the flexibility to create *additional committees* based on their own contexts. 
 6. **Culture and Sustainability (ESG)** and **Board Risk Committee** at Standard Chartered Bank
 7. **Credit Review Committee** and **Employees' Share Scheme Committee** at Maybank $\textemdash$ reviewing shares allocated to employees
