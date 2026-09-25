@@ -1,3 +1,4 @@
+Learning about the Best Practices for Internal Controls.
 ## Basel Committee on Banking Supervision (BCBS) $\textemdash$ Governance Principles for Banks
 a.k.a. BCBS-d328
 
@@ -43,7 +44,6 @@ Based on the COSO Framework, we can do some evaluation based on the 17 strategie
 
 ## MAS Guidelines on Internal Controls
 There are 12 dimensions of guidelines set out by MAS, we will be highlighting more interesting ones.
-
 ### Code of Conduct
 We have to conduct business activities with ethics, to promote a ethical and good cultural environment within the organization.
 

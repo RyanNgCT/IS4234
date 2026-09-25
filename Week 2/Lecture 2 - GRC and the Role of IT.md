@@ -31,6 +31,11 @@ Company tries to come up with effective governance mechanism that is ***cost eff
 > **Risk sharing** arises when the principal and agent have *different attitudes towards risk*.
 > - each side wishes to ship the risk off to the other party when they collaborate with each other.
 > - Need to design systems to ensure that risk is *shared in some way* such that both parties are **comfortable and can accept it.**
+$$
+\begin{align}
+\\\\\\\\
+\end{align}
+$$
 #### Discussion $\textemdash$ Amazon warehouse employee surveillance
 In France, Amazon logistic hubs have sensors installed on hand-held devices to record movement activity of employees to **increase productivity** and **reduce errors** (i.e. a control mechanism).
 
@@ -149,6 +154,11 @@ Good Governance is where there is **effective oversight**.
 Not always, it is business context-dependent.
 - depends on whether we are taking the perspective of a business owner or an employee.
 - in general, it does not (competition is something we might want to intentionally nurture).
+$$
+\begin{align}
+\\\\\\\\\\\\\\\\\\\\\\\\
+\end{align}
+$$
 ##### Design of WeChat
 WeChat has many features **not available** in other applications.
 - Chinese firms have been *widely seem as imitative* (of products in the market), but this doesn't apply to WeChat, which is a fresh and novel idea.
@@ -190,6 +200,11 @@ Theoretically, the shareholders choose their Board of Directors through company 
 > - individual shareholders **usually don't know** candidates for the BoD (so they just go with the flow)
 > - important shareholders with a larger portion of equity may have a **bigger voting power**
 > - some values that shareholders may look out for in board members include **integrity, ethics and competency**
+$$
+\begin{align}
+\\\\
+\end{align}
+$$
 ### Fiduciary Duties
 Board members are expected to serve fiduciary duties. They can be sued by shareholders if they do not fulfil these three aspects of fiduciary duties.
 - ==**duty of care:**== *deliberate consideration* and decisions which are *beneficial to the company*.
@@ -224,8 +239,8 @@ Help to serve the functions of advisory and oversight. Some "default" committees
 	- Nominating and Governance Committees are commonly combined.
 5. **Risk Management Committee** $\textemdash$ oversight of risk management in the organization.
 
-![board-committees-enhanced|450](../assets/board-committees-enhanced.png)
-
+![board-committees-enhanced|480](../assets/board-committees-enhanced.png)
+<br>
 Organizations have the flexibility to create *additional committees* based on their own contexts. 
 6. **Culture and Sustainability (ESG)** and **Board Risk Committee** at Standard Chartered Bank
 7. **Credit Review Committee** and **Employees' Share Scheme Committee** at Maybank $\textemdash$ reviewing shares allocated to employees
@@ -256,12 +271,17 @@ Organizations have the flexibility to create *additional committees* based on th
 	- Independent directors are *definitely non-executive* directors.
 	- But non-executive directors $\centernot\implies$ independent directors
 ##### Example: Berkshire Hathaway
-- Greg Abel is the CEO of the company
-- Warren Buffet was the *founder and ex-CEO* of the company
+- Greg Abel is the *current CEO* of the company
+- Warren Buffet was the *founder and the ex-CEO* of the company
 	- currently the **Chairman of the Board** and concurrently a **non-executive director** (no longer managing the company)
 	- not qualified for independent director (still have some material relationship with the company)
 
 - Previously, Buffet was both the CEO and the Chairman of the Board.
+$$
+\begin{align}
+\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
+\end{align}
+$$
 ## 3 Lines of Defence Model (3LoD)
 When setting **control mechanisms** to govern employee's behaviour, there are accepted models and one example is 3LoD.
 
@@ -425,6 +445,11 @@ Display trends in key metrics such as:
 - one of the pain points of doctors is having to write down the diagnosis (already adopted at some local hospitals)
 - **video-recording** the patients interactions is **not allowed**
 - use behaviour-based controls to monitor and auditing of tele-consults.
+$$
+\begin{align}
+\\\\\\
+\end{align}
+$$
 ###### 4. Red teaming approach 
 - whereby auditors or investigators pose as patients so that they can understand the on-the-ground situations and catch offending clinics
 
