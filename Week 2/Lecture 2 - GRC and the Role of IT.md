@@ -135,9 +135,9 @@ Good Governance is where there is **effective oversight**.
 - how we evaluate good governance is still context based.
 - properties include: integration of risk and control activities, integrated and quality information, integrated reporting.
 ### Poor Governance
-- **lack of visibility** $\textemdash$ focus on local area problems and interests
-- **duplication of work** $\textemdash$ resources are wasted because we are not aware of the work of other departments.
-- **organization and functional silos** $\textemdash$ different departments have limited coordination and communication
+- ==**lack of visibility**== $\textemdash$ focus on local area problems and interests
+- ==**duplication of work**== $\textemdash$ resources are wasted because we are not aware of the work of other departments.
+- ==**organization and functional silos**== $\textemdash$ different departments have limited coordination and communication
 - Others include: complexity, fragmentation, high costs, wasted information.
 #### Discussion $\textemdash$ Good governance require eliminating overlapping projects?
 Not always, it is business context-dependent.
@@ -169,55 +169,92 @@ Assuming a typical moderately sized organization, there are the following roles:
 
 Organizations are trying to make their structure as flat as possible in the modern workspace.
 ### Board Responsibilities
-The board is expected to provide advisory and oversight functions.
-- **Advisory:** consult with management regarding strategic and operational functions.
-- **Oversight:** 
+The board is expected to provide *advisory* and *oversight* functions.
+#### 1. Advisory
+Board consults with management regarding strategic and operational direction of the company.
+- Often, the BoD consists of individuals that are **experts in their own areas** (auditing, risk management, finance, legal etc.)
+- hope they give the correct advice to management
+#### 2. Oversight
+Board is expected to **monitor management** and ensure that it **acts diligently** in the *interests of shareholders* (and possibly stakeholders too).
+- responsible for *hiring/appointment and firing of the CEO*
+- in charge of *measuring corporate performance* $\implies$ evaluating management's contribution to the performance and awarding the necessary compensation
+- **oversight** of *legal & regulatory compliance* (i.e. audit process, reporting requirements for listed companies and industry-specific regulations)
 
-Theoretically, the shareholders choose their Board of Directors through AGMs.
-- individual shareholders usually don't know candidates for the BoD (so they just go with the flow)
-
-Expected to serve fiduciary duties.
-- **duty of care:** deliberate consideration and make decisions which are helpful to the org
-- **duty of loyalty**: rid conflict of interest and take care of the company not for their own benefit. Independence.
-- **duty of candor:** transparency in reporting to the relevant groups. Ensure that company fulfils disclosure requirements.
+> [!warning] Remark: Electing the Board
+Theoretically, the shareholders choose their Board of Directors through company AGMs.
+> - individual shareholders **usually don't know** candidates for the BoD (so they just go with the flow)
+> - important shareholders with a larger portion of equity may have a **bigger voting power**
+> - some values that shareholders may look out for in board members include **integrity, ethics and competency**
+### Fiduciary Duties
+Board members are expected to serve fiduciary duties. They can be sued by shareholders if they do not fulfil these three aspects of fiduciary duties.
+- ==**duty of care:**== *deliberate consideration* and decisions which are *beneficial to the company*.
+	- as opposed of giving "nonsensical" advice which could harm the company.
+- ==**duty of loyalty**:== board members should rid any conflict of interest 
+	- provide advisory for company's and shareholder's benefit and not their own. 
+	- expect board members to have independence.
+- ==**duty of candor:**== *transparency* in reporting and disclosures to the relevant groups. 
+	- Ensure that company fulfils its appropriate disclosure requirements.
 #### Discussion: Shareholder sues Intel Board
-Intel decided to grant a 10% equity stake to the US government.
-- share price increase recently could be due to the government's endorsement of the company (gaining more contracts)
-- stock price is not a good indication of performance, but the potential to do well in future.
-- argue that Intel may not have fully protected shareholder interest
-- raises question about governance, board oversight and Intel's relationship with federal authorities.
+Intel decided to grant a **10% equity stake** to the US government (which was previously not a shareholder)
+- Intel was doing very poorly in the semiconductor market and President Trump believes that the US government should support local semiconductor business.
+- Intel's recent share price increase could be due to the *government's endorsement of the company* $\implies$ gaining more contracts, resources and friendly policies from the government
+	- stock price is **not a good indicator of current performance**, but the *potential to do well in future*.
 
-Shareholder may have the argument that Intel liaising with the government may affect its independent decision making capabilities.
-- US government become a formal owner of equity $\implies$ may impact Intel's long term competitiveness in the market
-- think that Intel make a short-sighted decision.
-- might weaken the weight of the other individual shareholder's "voting power" on board decisions.
-#### Board Committees
-Help to serve the functions of advisory and oversight. Some basic committees include
-1. Audit Committee
-2. Compensation Committee
-3. Governance Committee
-4. Nominating Committee (turnover of directors)
+ Shareholder sued the Intel Board of Directors and argued that Intel **may not have fully protected shareholder interests** when approving allocation of the 10% equity to the government.
+- Shareholder always has the right to sue the Board if they feel it does not fulfil its fiduciary duties
+- Raises question about governance, board oversight and Intel's relationship with federal authorities.
 
-There are some "default committees" needed in a board, but organizations have the flexibility to create new committees.
+Shareholder may have the argument that Intel liaising with the government may **affect its independent decision-making capabilities**.
+- US government becomes a formal owner of equity $\implies$ may impact Intel's long term competitiveness in the market, since it might be influenced by national policies
+	- violated the **duty of care** $\textemdash$ shareholder could have thought that the Intel Board make a short-sighted decision without deliberate consideration about the long term effects.
+	- For other chipmakers like Nvidia, they are free to take deals with countries that could be considered as a threat like China (since they don't have a deal)
 
-Additional Committees can be set up as well.
-- Culture and Sustainability (ESG) and Board Risk Committee at Standard Chartered
-- Credit Review Committee (Banks)
-- Cybersecurity Committee (Zoom): oversight into Cybersecurity functions and posture
-	- hit by cyberattack, fined by SEC
+- Might weaken the weight of the other individual shareholder's "voting power" on board decisions.
+### Board Committees
+Help to serve the functions of advisory and oversight. Some "default" committees include
+1. **Audit Committee** $\textemdash$ overseeing company's external audit and is the main POC between the auditor and the company
+2. **Compensation Committee** $\textemdash$ sets compensation of the CEO and advise CEO on the compensation of other senior executives.
+3. **Governance Committee** $\textemdash$ evaluate company's governance structure, processes and recommend improvements where appropriate.
+4. **Nominating Committee** $\textemdash$ identifying, evaluating and nominating new directors to the board where required (i.e. turnover of directors themselves)
+	- Nominating and Governance Committees are commonly combined.
+5. **Risk Management Committee** $\textemdash$ oversight of risk management in the organization.
 
-Board size is probably limited (i.e. 8 to 12 people)
+Organizations have the flexibility to create *additional committees* based on their own contexts. 
+6. **Culture and Sustainability (ESG)** and **Board Risk Committee** at Standard Chartered Bank
+7. **Credit Review Committee** and **Employees' Share Scheme Committee** at Maybank $\textemdash$ reviewing shares allocated to employees
+8. **Cybersecurity Committee** $\textemdash$ oversight into cybersecurity functions and posture
+	- Board size is probably limited (i.e. 8 to 12 people), but Zoom requires this after they were *hit by a cyber incidents and fined by FTC*
+	- video-conferencing services are not very secure.
+	- Other pure cyber companies like CrowdStrike may not have their own cybersecurity committee.
 
-CEO can serve as the chairman of the board in the US and when the CEO is the founder.
-- if the CEO is not the founder, then it depends.
-- no $\textemdash$ high risk of fraud (Germany)
-#### Board Independence
-Composition of the Board
-- **Chairperson**: leads the board
-- **Executive Directors:** directors who hold management positions in the org such as the CEO
-- **Non-executive directors**: directors not involved in daily management (influential shareholders).
-- **Independent directors:** people without relationships that could materially interfere with their objective judgment.
-	- Independent directors are definitely non-executive, but non-executive directors $\centernot\implies$ independent directors
+> [!warning] Remark: CEO as Chairman of the Board
+> CEO can serve as the chairman of the board **in the US**.
+> - an example is Eric Yuan, the CEO of Zoom.
+> 
+> Often the case when the **CEO is also the founder** (conflict of interest is somewhat alleviated).
+> - if the CEO is not the founder, then it is very case-by-case and context-based.
+> - in Germany, this is not possible by law to prevent a **conflict of interest** design with a **high risk of fraud**.
+### Board Independence
+> [!note] Board Independence
+> **Board Independence** is the degree to which a director is *free from conflicts of interest* that might compromise their ability to act *solely in the interest of the firm*.
+> - shareholders expect some degree of independence guaranteed.
+#### Composition of the Board
+- ==**Chairperson**:== leads the board and plays a supervisory role.
+- ==**Executive Directors:**== directors who hold *management positions* in the org such as the CEO
+- ==**Non-executive directors**:==  board members **not involved** in daily management
+	- provide external perspective and can challenge management's decisions 
+	- could be influential shareholders whose interests can be affected by company's decisions.
+
+- ==**Independent directors:**== people *without relationships* that could interfere with their objective judgment.
+	- Independent directors are *definitely non-executive* directors.
+	- But non-executive directors $\centernot\implies$ independent directors
+##### Example: Berkshire Hathaway
+- Greg Abel is the CEO of the company
+- Warren Buffet was the *founder and ex-CEO* of the company
+	- currently the **Chairman of the Board** and concurrently a **non-executive director** (no longer managing the company)
+	- not qualified for independent director (still have some material relationship with the company)
+
+- Previously, Buffet was both the CEO and the Chairman of the Board.
 ## 3 Lines of Defence Model (3LoD)
 When setting **control mechanisms** to govern employee's behaviour, there are accepted models and one example is 3LoD.
 - in reality, we can be more flexible when implementing the 3LoD model
