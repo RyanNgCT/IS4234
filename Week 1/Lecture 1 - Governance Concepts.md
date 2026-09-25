@@ -75,6 +75,11 @@ Generally, the study observed that investors perceived well-governed countries t
 #### Discussion: FTX
 - commercial business that is fundamentally different from a research institute
 - cannot have the assumption that managers or leader have strong ethics and not that they will always think about stakeholders.
+$$
+\begin{align}
+\\\\\\
+\end{align}
+$$
 #### Debatable Governance Cases
 ###### ChatGPT ban in Italy
 - banned in Italy over privacy concerns after GPT was made publicly available.
