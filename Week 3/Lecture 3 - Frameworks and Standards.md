@@ -55,12 +55,13 @@ COSO is the **de-facto framework** used to **meet the internal control requireme
 > - **reliability** of financial reporting
 > - **compliance** with applicable laws and regulations.
 ### Application Scope
-SOX applies to companies that are **publicly traded in the US** (i.e. companies who are listed on stock exchanges like NYSE or NASDAQ)
-- applies also to **subsidiaries** fully owned by a public company.
-- also applies to **foreign companies listed** on US stock exchanges or those required to file reports with the US SEC
-	- i.e. GRAB is a local SG company, but also needs to follow the SOX requirement
+>[!tip] SOX application
+>SOX applies to companies that are **publicly traded in the US** (i.e. companies who are listed on stock exchanges like NYSE or NASDAQ)
+> - applies also to **subsidiaries** fully owned by a public company.
+> - also applies to **foreign companies listed** on US stock exchanges or those required to file reports with the US SEC
+> 	- i.e. GRAB is a SG company, but it needs to follow the SOX requirement
 
-Investors will have *more confidence* w.r.t. governance arrangements for companies needing to comply with SOX.
+Investors will have **more confidence w.r.t. governance arrangements** for the companies required to comply with SOX.
 #### Discussion: FTX Collapse
 FTX was **founded in the Bahamas**, but **offered services** in the US.
 - they have US investors
@@ -106,21 +107,19 @@ Based on the COSO Framework, we can do some evaluation based on the 17 strategie
 | Monitoring activities       | Conducts ongoing and/or separate evaluations            | No assessment of complaints                                                | Set up records and measures of complaints         |
 | Monitoring activities       | Evaluates and communicates deficiencies                 | Failure to communicate whistleblowing activities to the Board of Directors | Establish a direct reporting channel to the Board |
 ## MAS Guidelines on Internal Controls
-There are 12 dimensions of guidelines set out by MAS.
-- divided into control environment and business process controls.
-- some of the *more relevant dimensions* are listed below
+There are **12 dimensions of guidelines / controls** as set out by MAS.
 ### Policies and Procedures
 - Set of comprehensive policies for managing significant risks and approved by the board.
 - Appropriate procedures to implement policies that are reviewed and updated regularly.
 ### Code of Conduct
 We have to **conduct business activities with ethics**, to promote a ethical and good cultural environment within the organization.
-- send strong signal to investors and potential customers that they develop a good culture.
+- send *strong signal* to investors and potential customers that they have a **good culture**.
 ### Delegation of Authority
 Ensuring that **ownership, accountability and authority** is *properly designed and maintained* within the organization.
 - who owns what and who is accountable for what?
 - design should be **logical and justifiable** (in event of any court cases)
 ### Segregation of Duties
-How to effectively guard against fraudulent activities, risk of unauthorized transactions, data manipulation for personal gain and concealment of irregularities.
+How to effectively **guard** against *fraudulent activities*, *risk of unauthorized transactions, data manipulation for personal gain* and *concealment of irregularities*.
 - separate duties and roles to **restrict or prevent** staff from **managing an entire transaction flow.**
 	- one doing the work **should not** be the one also auditing the work (there should be at least two pairs of eyes).
 	- should implement this where possible, in spite of constraints and challenges.
@@ -133,64 +132,94 @@ How to effectively guard against fraudulent activities, risk of unauthorized tra
 #### Discussion: Nick Leeson & Bankruptcy of Barings Bank
 Nick Leeson represents Barings bank and move to Singapore and conduct transactions.
 - the bank gave him power to **supervise his own actions**, rather than reporting to a superior.
-	- he is the "star investor" of the bank and confident of himself
+	- he is the "star investor" of the bank and was quite confident in himself and his trades
 	- none of the managers who were suspicious of him reviewed his actions (due to self interest and agency theory)
 
 - eventually, he lost $1.3 billion of the bank's money in risky and unauthorized trades (in futures trading)
 	- hide losing bets into a hidden account so that the bosses couldn't keep track of it.
 
 - Barings bank did not double check the purpose of money they sent over to cover stock futures for "clients"
-	- Baker became the head of in-house trading that valued tight oversight and quickly noticed about Leeson's department ("clients" not keeping up with their fees).
-
-Technology nowadays is **much better than** it is in the 1990s (with the separation of duties).
-- in reality, there will be discrepancies (i.e. unconscious favouritism to override the original controls).
-- hard to ensure policies are properly enforced, especially if everyone is doing audits for formality's sake.
+	- Barings Bank **treated him more favourably** as compared with a typical employee
+		- more autonomy, power and convenience as a trader and allow him to override controls
+		- human nature to favour some people, so may be hard to guarantee segregation of duties and inadvertently cause discrepancies
+		- such **unconscious favouritism problems** will still exist with AI and advanced technology.
+	- Audit team fly to Singapore to check but *found nothing* $\implies$ third line of defense **not exactly working well** as checks and balances
+		- hard to ensure policies are properly enforced, especially if doing audits for *formality's sake*.
+	
+- Baker became the head of in-house trading that valued tight oversight and quickly noticed about the issues in Leeson's department ("clients" not keeping up with their fees).
 ### Mandatory Leave
-Is an effective practice. i.e. using garden leave
-- mandatory block leave of at least 5 consecutive business days for employees in risk taking, management and control positions.
-- try to decrease fraud as much as possible by auditing their work during this period
+Is an effective practice. i.e. mandating garden leave
+- MAS mandates mandatory block leave of **at least 5 consecutive business days** for employees in risk taking, management and control positions each year.
+	- exceptions to this rule require formal approval.
+	- these employees know the problems in transactions and business operations of financial institutions.
 
-- it is important to audit the people who are in charge of looking at risk $\implies$ remove the risk of cover-up cases.
-#### Discussion: OSA Mandatory Leave
-US Office of the State Auditor implements this.
+Aim is to try to and decrease fraud as much as possible by checking employee's work during this period.
+- it is **important to audit** employee's who are in charge of looking at risk $\implies$ decrease the risk of *cover-up cases*.
+#### Discussion: Office of State Auditor, Minnesota Mandatory Leave
+US Office of the State Auditor implements mandatory leave **via the law**.
+- in this case they apply it to employees with financial responsibilities in government agencies.
+- when employees never takes a leave $\implies$ could be a red flag.
+- someone else **cross-trained in bookkeeping and cash functions** will perform the work during mandated vacation period.
 ### Handling of Complaints & Whistleblowing Channels
-A high frequency of complaints may indicate inadequate controls or non-compliance cases.
-- complaints are the location where we detect problems in the system.
-#### Discussion: SingPost Incident 2024
-*Group CEO, CFO and director of the international business unit (IBU)* fired by the BoD because of their failure in well-managing the organization.
-- whistleblowing report was filed from their ecommerce clients who let SingPost handle deliveries $\implies$ found many fake delivery attempts
+A **high frequency of complaints** may indicate *inadequate controls* or *non-compliance with existing procedures*.
+- complaints are the key way to **identify issues** with employees and governance **from external sources.**
+- proper procedures to record, investigate and monitor complains $+$ handle complaints fairly.
+- provide board members with **periodic summary reports** on complains and handling of complaints (should reach the BoD level).
+#### Discussion: SingPost Incident, 2024 $\textemdash$ Falsified Delivery Transactions
+Three senior leaders: *Group CEO, CFO and director of the international business unit (IBU)* fired by the BoD because of their failure in well-managing the organization.
+- **whistleblowing report** was filed from an ecommerce client that agreed that SingPost handle deliveries for them **in contract** 
+	- found many fake delivery attempts with parcels not being delivered (that comes with penalties).
+- we consider this to be a big incident with severe impact since senior leaders were fired.
 
-- three unidentified managers were directly involved, performed or manually approved "delivery failure" attempt status codes, even though no delivery attempt was actually made.
-	- status indicated is "delivery failure", meaning no one was able to receive the package
-	- issue was previously reported to the senior management of the group.
-	- group senior management tried to adjust the representation and downplay it $\implies$ due to their negligence, they were fired.
+Three unidentified managers **performed or manually approved "delivery failure" attempt** status codes, even though no delivery attempt was actually made.
+- status indicated is "delivery failure", meaning no one was able to receive and sign for the package
+- issue was previously reported to SingPost senior management, but it was **covered up**.
+- group senior management tried to adjust their representation and downplay it $\implies$ due to their negligence, they were fired.
+- investigation found credible evidence showing the falsification of transactions and a police report was made against them $\implies$ abusing consumers.
 
-- whistleblowing report was filed to the board of directors and the regulator, IMDA
-	- IMDA has no regulation power over their International Business Unit, but they have power to take the complaints seriously.
+Whistleblowing report was filed to the board of directors and local regulator, IMDA.
+- IMDA has **no regulation power** over their **International Business Unit**, which serve the international market.
+- but they have some influence to urge SingPost to *take the complaints seriously* $\implies$ relates to limits of extraterritorial enforcement.
 
-If companies do not have a feedback channel, it can indicate a lapse in proper governance practices.
-- even if the group CEO and CFO don't handle the complaints well, the board takes care of this.
+If companies do not have a **feedback channel**, it can indicate **lapses in governance practices**.
+- even if the group CEO and CFO don't handle the complaints well, the board eventually takes care of this.
 
-**Question:** is it too much to mete out punishments for the senior management to be fired or take responsibility for the errors made by the middle management?
-- more reasonable to fire the director of IBU because he is directly related.
-- CEO and CFO had a poor handling of complaints, which indicates serious issues with their professionalism.
-- when complaints were received, BoD asked the CEO and CFO to investigate the IBU, but they concluded that there were no wrongdoing.
+> [!question] Is it too much for some of the senior managers to be *fired* and take responsibility for errors made by middle management?
+> Group CEO and CFO decided to initiate legal suit against SingPost because they *felt unfairly treated*.
+> - **more reasonable** to fire just the director of IBU because he is directly accountable.
+> 	- CEO and CFO have a lot on their plate (?)
+> <br>
+> - CEO and CFO **poorly handled complaints** from its customers, which indicates serious issues with their professionalism.
+> 	- illustrates their neglect of the issue.
+> 	- when complaints were received, BoD asked the CEO and CFO to investigate the IBU with audit teams, but they denied any wrongdoing on the IBU's side.
+> 	  
+> CEO and CFO needs to ensure competency, integrity and due diligence in governing the company.
 
-CEO and CFO needs to ensure due diligence in governing one's company
-##### Three main control lapses
-1. *Policies and Procedures* $\textemdash$ lack of proper SOPs, loosely managed within the IBU
-
-2. *Code of Conduct* $\textemdash$ reflected in company's culture (rules are not well established and enforced)
-	- staff don't exactly follow the rules and they have a mentality of covering up.
-	- middle management have a lack of recognition for the consequences.
-	- as opposed to NUS where people honour integrity and responsibility.
-
-3. *Separation of duties* $\textemdash$ not have the one who update the delivery status be also the one who approves the status.
-	- the setting of the status can be automated instead of using human inputs (to what extent do we allow human manipulation of the data).
-	- we need to decide on how we want to delegate the authority before designing the system for separation of duties.
+> [!example] Three main control lapses
+> 1. ***Policies and Procedures*** $\textemdash$ lack of proper SOPs, loosely managed within the IBU
+> <br>
+> 2. ***Code of Conduct*** $\textemdash$ reflected in company's culture (rules are not well established and enforced)
+> 	- staff don't exactly follow the rules and they have a mentality of covering up.
+> 	- middle management have a lack of recognition for the consequences.
+> 	- as opposed to NUS where people honour integrity and responsibility.
+> <br>
+> 3. ***Separation of duties*** $\textemdash$ not have the one who update the delivery status be also the one who approves the status.
+> 	- the setting of the status can be automated instead of using human inputs (to what extent do we allow human manipulation of the data).
+> 	- we need to decide on how we want to delegate the authority before designing the system for separation of duties.
 ### Staff Compensation
-Provide reasonable incentives for good conduct and performance.
-- avoid incentives for excessive risk taking (i.e. Barings Bank)
+Provide reasonable incentives for *good conduct and performance* and working in an ethical way.
+- implement compensation policies for **good risk management, control and independent valuation functions** (from trading activities/sales).
+- avoid providing incentives for excessive risk taking (i.e. Barings Bank)
+### Recruitment
+Ensuring that applicants are adequately screen for experience, capability and intrgity.
+- include background employment checks to assess character and track record.
+
+### Staff Training & Education
+Ensure that staff are equipped with knowledge of new productsm regulatiory changes etc.
+- identify skill gaps and assess training needs regularly.
+- conduct structured training to ensure staff are well trained.
+
+Where appropriate, can implement job rotation to reduce risk of high turnover (and maybe for mandatory leave also).
 ## Control Objectives for Information & Related Technology (COBIT)
 COBIT is used for IT governance and its 2019 iteration has *6 key governance principles*.
 1. Providing stakeholder value
