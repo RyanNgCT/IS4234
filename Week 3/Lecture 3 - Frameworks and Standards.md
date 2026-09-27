@@ -195,17 +195,26 @@ If companies do not have a **feedback channel**, it can indicate **lapses in gov
 > 	  
 > CEO and CFO needs to ensure competency, integrity and due diligence in governing the company.
 
+Description of the key areas
 > [!example] Three main control lapses
-> 1. ***Policies and Procedures*** $\textemdash$ lack of proper SOPs, loosely managed within the IBU
+> 1. ***Policies and Procedures*** $\textemdash$ are flawed due to the lack of proper SOPs
+> 	- SOPs not well managed within the IBU and not reasonably reflected on a systems level (SysSP)
 > <br>
-> 2. ***Code of Conduct*** $\textemdash$ reflected in company's culture (rules are not well established and enforced)
-> 	- staff don't exactly follow the rules and they have a mentality of covering up.
-> 	- middle management have a lack of recognition for the consequences.
+> 2. ***Code of Conduct*** $\textemdash$ reflected in **company's culture** (rules are not well established and enforced amongst the staff)
+> 	- C Suite don't exactly follow this as they have a mentality of covering up $\implies$ don't demonstrate enough responsibility and due diligence.
+> 	- middle management have a **lack of recognition** for the **consequences**, think that they can falsify transactions w/o being caught $\implies$ indicating that the culture at SingPost is **somewhat *corrupt*** which SingPost needs to rectify (through staff training and other means).
 > 	- as opposed to NUS where people honour integrity and responsibility.
 > <br>
-> 3. ***Separation of duties*** $\textemdash$ not have the one who update the delivery status be also the one who approves the status.
-> 	- the setting of the status can be automated instead of using human inputs (to what extent do we allow human manipulation of the data).
-> 	- we need to decide on how we want to delegate the authority before designing the system for separation of duties.
+> 3. ***Separation of duties*** $\textemdash$ **cannot** have the one who updates delivery status also be the one who approves the status.
+> 	- the setting of the status *could be automated* instead of using manual inputs $\textemdash$ to what extent do we allow human manipulation of the data.
+> 	- at least need others to audit and verify the action being made was legitimate and not because of self-interests.
+> 		- if however, there are colluding of employees happening, then this is another issue that is hard to resolve.
+> 	- need to decide on **how to delegate authority** before designing the system for separation of duties effectively (causal component)
+
+> [!fail] Not a main control lapse
+> - *Handling of complaints* is **not considered** a lapse as eventually, the SingPost BoD still took the complaints seriously and conducted an investigation.
+> 	- for overall complaints handling, it includes **both** the company itself and its board as well.
+> - *Staff Training and Education* somewhat overlapping with the code of conduct or ethical handling of the issue, but not a direct main lapse.
 ### Staff Compensation
 Provide reasonable incentives for *good conduct and performance* and working in an ethical way.
 - implement compensation policies for **good risk management, control and independent valuation functions** (from trading activities/sales).
@@ -213,33 +222,62 @@ Provide reasonable incentives for *good conduct and performance* and working in 
 ### Recruitment
 Ensuring that applicants are adequately screen for experience, capability and intrgity.
 - include background employment checks to assess character and track record.
-
 ### Staff Training & Education
-Ensure that staff are equipped with knowledge of new productsm regulatiory changes etc.
+Ensure that staff are equipped with knowledge of new products regulatory changes etc.
 - identify skill gaps and assess training needs regularly.
 - conduct structured training to ensure staff are well trained.
 
-Where appropriate, can implement job rotation to reduce risk of high turnover (and maybe for mandatory leave also).
+Where appropriate, can implement **job rotation** to reduce risk of high turnover (and maybe for mandatory leave also).
 ## Control Objectives for Information & Related Technology (COBIT)
-COBIT is used for IT governance and its 2019 iteration has *6 key governance principles*.
-1. Providing stakeholder value
-2. A holistic approach: all parties should work together (policy, culture and system level)
-3. Dynamic governance system: keep updating the frameworks as environment change (to keep pace)
-4. Governance distinct from management
-5. Tailored to enterprise needs
+COBIT is another **leading governance framework** used for **==IT governance and control==**. 
+- best practice framework created by the Information Systems Audit and Control Association (ISACA), benchmarked against some national frameworks like those by the NIST.
+- provides set of implementable controls over IT around IT-related processes and enablers.
+
+Its 2019 iteration has *6 key governance principles*.
+1. **Providing stakeholder value**
+2. **A holistic approach:** all parties should *work together* on *policy, culture and systems level*
+3. **Dynamic governance system:** keep updating frameworks as environment change (to keep pace)
+4. **Governance distinct from management:** independence
+5. Tailored to **enterprise need:** serving specific business needs
 6. End-to-end governance
 
-Relationship between goals and objectives
-Stakeholder drivers and needs $\rightarrow$ Enterprise goals $\rightarrow$ Alignment goals $\rightarrow$  Governance and management objectives 
+COBIT provides the **structure** to drive governance, but is **not a prescriptive framework** (i.e. can be adapted based on org's context). Domains of COBIT are broken down as follows:
+
+> [!example] Domains of COBIT
+> 1. *Governance objective domain*
+> 	- Evaluate, Direct and Monitor
+> 2. *Management objective domains* (when directly managing IT projects).
+> 	- Align, Plan and Organize
+> 	- Build, Acquire and Implement
+> 	- Deliver, Service and Support
+> 	- Monitor, Evaluate and Assess
+
+![COBIT-internal-stakeholders|550](../assets/COBIT-internal-stakeholders.png)
+
+![COBIT-external-stakeholders|500](../assets/COBIT-external-stakeholders.png)
+### Custom-design of a Governance System
+1. **Understand the enterprise context and strategy** (i.e. understanding the enterprise strategy, enterprise goals, risk profile)
+2. **Determine initial scope of the governance system** (i.e. considering IT issues, risk profile etc.)
+3. **Refining the scope of the governance system** (i.e. considering the threat landscape, compliance requirements, sourcing model, IT implementation methods and strategy, size of enterprise, role of IT)
+4. **Conclude governance system design** (and resolve priority conflicts along the way)
+#### Relationship between goals and objectives
+Stakeholder drivers and needs $\rightarrow$ Enterprise goals $\rightarrow$ Alignment goals $\rightarrow$  Governance and management objectives
+- arrow direction specify which drives the other.
+- stakeholders refer to both internal and external ones $\textemdash$ regulators, investors, shareholders, customers etc.
+- governance and management goals are the lowest level technical designs.
 #### Example: NUS IT
-NUS directly adopts COBIT framework
+NUS directly adopts COBIT framework as the overarching governance model
 - specify how NUS IT is governed and adopts COBIT
+- below that, they also have IT service delivery best practices including Project Portfolio Management, Project Management Framework, ITIL, Software Development Lifecycle and Information Security Management System.
+
+	![NUS-IT-COBIT|300](../assets/NUS-IT-COBIT.png)
 #### Discussion: Ranking of 3 stakeholder groups
+Design of separation of duties, delegation of authorities etc. is required at a lower level. But at a strategic level, it **shapes** how the business views different groups.
+
 Jack Ma's perspective.
 - **Consumers** first because we serve them and they pay for our products and services
 - **Employees** second because they are family
 - **Investors** third because they are not always loyal
-
 ## Other GRC Frameworks
 GRC Frameworks and Standards also exist from the following organizations:
 - International Organization for Standardization (ISO)
