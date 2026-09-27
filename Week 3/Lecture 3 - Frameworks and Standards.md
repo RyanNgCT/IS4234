@@ -273,11 +273,15 @@ NUS directly adopts COBIT framework as the overarching governance model
 	![NUS-IT-COBIT|300](../assets/NUS-IT-COBIT.png)
 #### Discussion: Ranking of 3 stakeholder groups
 Design of separation of duties, delegation of authorities etc. is required at a lower level. But at a strategic level, it **shapes** how the business views different groups.
+###### Jack Ma's perspective
+- **Consumers** first because we serve them and they *pay for products and services*.
+- **Employees** second because they are *like family* (treat them ethically).
+- **Investors** third because they are not always loyal and interested in *short-term monetary benefits*.
 
-Jack Ma's perspective.
-- **Consumers** first because we serve them and they pay for our products and services
-- **Employees** second because they are family
-- **Investors** third because they are not always loyal
+As long as **customers and employees** are treated well, there will be investors coming to invest in the company (from a business development POV).
+- prioritizing investors may result in customers and employees being neglected.
+###### Governance perspective
+No clear answer. If playing safe, then will answer as equally important
 ## Other GRC Frameworks
 GRC Frameworks and Standards also exist from the following organizations:
 - International Organization for Standardization (ISO)
