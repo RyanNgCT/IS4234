@@ -44,6 +44,12 @@ NUS primary activities are in research and education.
 Effectiveness of the above formal structure is a different story.
 
 (All of the above)
+
+$$
+\begin{align}
+\\\\
+\end{align}
+$$
 ### WeWork Case Study
 WeWork used to be a *star in tech entrepreneurship* focused on co-working spaces that **failed to IPO** and is now trying to **convert back into a private company**.
 - WeWork quadrupled its valuation in 5 years and expanding its location footprints.
@@ -74,8 +80,12 @@ Interpersonal relationships with the founder **cannot really be quantified** on 
 	- assume that Neumann has the best interests of the company since he is the founder.
 - arrangements are useless since there are social, psychological and interpersonal level that weaken independent director's influence and power in the Board.
 ##### Another Example: SpaceX 
-Governance structure and problems faced by SpaceX is similar to WeWork. 
+Governance structure and problems faced by SpaceX are **similar** to WeWork. 
 1. **Dominating central power:** Elon Musk
+	- limiting of shareholder's voting rights
 2. **Governance at BoD levels:** Weak, since Elon Musk can decide everything (since he has the most influence)
 	- MSCI awarded SpaceX a 3.2/10 for ESG rating.
+	- similar red flags arise from the WeWork example.
+
+Neumann is more financially driven and self-interested while Elon cares more about their ego.
 
