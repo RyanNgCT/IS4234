@@ -39,6 +39,11 @@ Not just limited to banks or financial institutions.
 Need to ensure that **audit committee is 100% independent** (i.e. composed of **independent** or **non-executive** board members)
 - for the BoD, there are usually 10 people, with certain seats reserved for executive directors.
 - for other committees, it is *fine to have executive directors* there because they can **share insights** with the relevant committee so that they **perform tasks more efficiently**.
+$$
+\begin{align}
+\\\\\\
+\end{align}
+$$
 ## Committee of Sponsoring Organizations $\textemdash$ Internal Controls Framework (COSO ICF)
 COSO is the **de-facto framework** used to **meet the internal control requirements** for the Sarbanes-Oxley Act, 2002 in the US.
 - focus on financial record keeping and reporting
@@ -77,6 +82,12 @@ As a global or US investor, trading with FTX could be **very risky** since it on
 - financial record keeping is quite laxed as required by SOX in the US $\implies$ risk for users is very high
 - **does not mean** that FTX **won't be held liable** by US laws other than SOX (i.e. US criminal law) $\implies$ as long as they are *performing fraud and cheating investors*, they can be held liable for other laws.
 	- this is regardless of where the company is registered.
+
+$$
+\begin{align}
+\\\\\\
+\end{align}
+$$
 ### Internal Control Integrated Framework 2013
 We have *five interrelated components*, which are further split up into 17 sub-categories:
 - **control environment** $\textemdash$ dealing with BoD and senior management, structures and teams
@@ -111,6 +122,11 @@ There are **12 dimensions of guidelines / controls** as set out by MAS.
 ### Policies and Procedures
 - Set of comprehensive policies for managing significant risks and approved by the board.
 - Appropriate procedures to implement policies that are reviewed and updated regularly.
+$$
+\begin{align}
+\\\\\\\\\\\\\\
+\end{align}
+$$
 ### Code of Conduct
 We have to **conduct business activities with ethics**, to promote a ethical and good cultural environment within the organization.
 - send *strong signal* to investors and potential customers that they have a **good culture**.
@@ -195,7 +211,13 @@ If companies do not have a **feedback channel**, it can indicate **lapses in gov
 > 	  
 > CEO and CFO needs to ensure competency, integrity and due diligence in governing the company.
 
-Description of the key areas
+$$
+\begin{align}
+\\\\\\\\\\\\\\\\\\\\\\\\\\
+\end{align}
+$$
+
+##### Description of the key lapses
 > [!example] Three main control lapses
 > 1. ***Policies and Procedures*** $\textemdash$ are flawed due to the lack of proper SOPs
 > 	- SOPs not well managed within the IBU and not reasonably reflected on a systems level (SysSP)
@@ -232,7 +254,11 @@ Where appropriate, can implement **job rotation** to reduce risk of high turnove
 COBIT is another **leading governance framework** used for **==IT governance and control==**. 
 - best practice framework created by the Information Systems Audit and Control Association (ISACA), benchmarked against some national frameworks like those by the NIST.
 - provides set of implementable controls over IT around IT-related processes and enablers.
-
+$$
+\begin{align}
+\\
+\end{align}
+$$
 Its 2019 iteration has *6 key governance principles*.
 1. **Providing stakeholder value**
 2. **A holistic approach:** all parties should *work together* on *policy, culture and systems level*
@@ -265,6 +291,11 @@ Stakeholder drivers and needs $\rightarrow$ Enterprise goals $\rightarrow$ Align
 - arrow direction specify which drives the other.
 - stakeholders refer to both internal and external ones $\textemdash$ regulators, investors, shareholders, customers etc.
 - governance and management goals are the lowest level technical designs.
+$$
+\begin{align}
+\\
+\end{align}
+$$
 #### Example: NUS IT
 NUS directly adopts COBIT framework as the overarching governance model
 - specify how NUS IT is governed and adopts COBIT

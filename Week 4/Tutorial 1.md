@@ -1,5 +1,6 @@
-#### Q1. 
+#### Q1. To whom should enterprise risk audit committee report to?
 BoD
+- can take the SingPost case as an example (whistleblowing and audit should still be effective even if C-suite fails).
 
 #### Q2: Who can be a member of the BoD?
 - CFO can be member of BoD as an executive director
