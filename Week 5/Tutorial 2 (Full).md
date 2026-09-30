@@ -48,18 +48,83 @@ But if the company in question is SingTel. Then SingTel being a CIIO is **legall
 - notify PDPC because SingTel is a private company.
 ### FTX Collapse
 
+#### MCQ 1
+Fist currency is currency that is not dependent on other assets and commodities.
+- USD is an example
+- should be a reliable measure of value.
+
+#### MCQ 2
+China blocks cryptocurrency in general (not allowed to access FTX).
+
+Singapore, Japan and USA opens up their market for cryptocurrencies.
+- for Japan, they use cash reserves as a liquidity requirement for a cryptocurrency exchange $\implies$ to better compensate their victims.
+- Japan has previously been met with incidents concerning cryptocurrency before, so their regulation is tighter.
+- SG and US's requirements for cash reserve is lower.
+	- SG wants to make the market as open as possible to be more business friendly
+	- Also SG has not been involved in significant incidents.
+
+Victims are able to claim up to 110% from FTX after its collapse.
+- price of cryptocurrency is very volatile and it went up when they sought compensation $\implies$ price rose about 5 times from 2022 to 2025.
+
+#### MCQ 3
+1.5% of Temasek's stake in FTX US.
+- even though cryptocurrency is considered to be very risky, well-off countries also invest in cryptocurrencies (countries also have some reserves to diverse their portfolios). 
+- impossible to acquire a seat at the board level, since 1.5% is a very small investment.
+
+#### MCQ 4
+SEC, Commodities and Futures Trading Commission and US Department of Justice.
+- FTX is not listed in the US stock market and not established in the US.
+- a lot of US consumer's benefits have been compromise $\implies$ SEC allowed to take action and investigate.
+- Actions at FTX Management concerns potential fraud and misconduct, so liable got charges from justice department.
+
 #### Question 1
 Volatility of the value of cryptocurrency. Given that cryptocurrency assets are illiquid, this also made it an issue, especially when Alameda tried to sell its own holdings, which would lead to the value of their collateral being decreased.
 
 Given that Alameda Research was also run by the same founder SBF, there might not have been proper checks and balances.
+- Alameda's balance sheet was dominated by FTT.
+- don't disclose information about the company's valuation $\implies$ know that it is wrong
+- can just artificially inflate or manipulate the value of the FTT cryptocurrency
+
+Systematic risk between the two companies.
 
 #### Question 2
-###### Alleged Misconduct
-- SBF misled investors and the public by lying to them that their assets and the company is fine, when they paused all customer withdrawals the next day and FTX's stock price fell ~80%
+Conflict of interest design itself does not establish fraud or misconduct behaviour automatically.
 
+###### Alleged Misconduct
+- FTX was fraudulent in nature and the founders deliberately prevent customers and investors from understanding what they were funding $\implies$ deceptive practices. 
+	- SBF misled investors and the public by lying to them that their assets and the company were doing fine, when they paused all customer withdrawals the next day and its stock price fell ~80%
+
+- Misappropriate use of consumer funds by deliberately creating features that allow Alameda to withdraw funds and bypass normal risk controls.
 ###### Poor business judgement / excessive risk-taking
 
 #### Question 3
+Bahamas has almost non-existent regulatory oversight.
+- As an investor, Temasek's investment team "tries" to examine the surrounding financial statements and disclosures $\implies$ unable to judge whether FTX is good
+	- hard to judge the founding team, as people are the most difficult  
 
 
+Auditor Firm Prager Metis also was charged for negligence by the FTX.
+- every firm is a company, also want to renew contracts with big clients $\implies$ if they give too much points to fix, then their contract may not be renewed
+- in reality, hard to ensure independence of auditors entirely as well.
 #### Question 4
+Goes back to risk management $\textemdash$ impossible for regulators to have real time monitoring or reporting services.
+- for more critical risk items (based on category), we can have real-time reporting and mandatory
+
+Whistleblowing cannot be tampered with.
+- regulator should guarantee that insiders or employees have a channel to report issues and that they have to be well-protected.
+- effective way to better regulate practitioners.
+- whistleblowing channels also for competitor's malpractice. 
+	- highly lightly, insiders were the one who approach CoinDesk.
+
+California is the leading area for AI firms.
+- Governors are strengthening the whistleblowing bill for the AI sector.
+---
+## Project
+For this incident, is the root cause intentional or unintentional?
+- allows us to find a way to address the gap
+- if they have good intentions, then dashboard is a good way (use of compliance technology)
+	- centralize reporting
+	- might more realistic and relevant
+
+- this is **not effective** for corrupted organizations (compliance technology solution is irrelevant) that commit fraud
+	- then we should take the role of the regulatory and go for supervisory technology

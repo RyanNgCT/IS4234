@@ -123,16 +123,16 @@ Demonstrates a failure in bank risk management approach.
 - make some naïve mistakes that led to its collapse.
 
 Silicon Valley Bank used to be the 16th largest bank in the US.
-- tech companies prefer to deposit their cash in SVB (so they cash affluent)
+- tech companies prefer to *deposit their cash in SVB* (so they cash affluent)
 - Company made a wrong investment decision in *long-dated US government bonds* (locked-in by it) using the cash from depositors
 	- deposited a large portion of their capital in it
 	- decision makers felt that US bond rate is stable, so it is a safe investment
 
-- when interest rates rose, the bond prices fell
+- when interest rates rose, the **bond prices fell**
 	- if SVB were to hold the bonds for a long time until they mature, then they would receive capital (investment and interest) back and then they will be able to pay depositors.
 	- SVB did not have much cash liquidity as a result
 
-- SVB started selling some of their bonds at steep losses and spooked its investors and customers.
+- SVB started **selling** some of their **bonds at steep losses** and spooked its investors and customers.
 	- signalling to investors that there was some issue with the bank and resulted in a classic bank run
 	- did not have enough cash to pay off depositors
 
