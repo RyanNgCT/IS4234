@@ -39,6 +39,11 @@ Starbucks **should** notify CSA, PDPC and SPF (*should* means it is expected to 
 	- i.e. SingPost reported their directors for fraudulent practices to the police and terminated their employment
 
 - **CSA**: encourage practitioner to notify them about incidents and attacks, to support investigations, monitoring of threats and better inform other companies through advisories etc.
+$$
+\begin{align}
+\\\\
+\end{align}
+$$
 #### Question 7
 Starbucks **legally required** notify *PDPC* because there will be legal consequences if it is not done (within 3 calendar days).
 - it is alright if the firm does not want to file a police report and with CSA
@@ -78,16 +83,20 @@ Victims are able to claim **110% of their original investments** from FTX after 
 Different from Temasek's stake in FTX globally.
 #### MCQ 4
 SEC, Commodities and Futures Trading Commission and US Department of Justice.
-
-**SEC**
+###### SEC
 - FTX is not listed in the US stock market and not established in the US.
 - Since a lot of **US investor's financial benefits** have been **compromised** in the FTX collapse (i.e. case of fraud) $\implies$ SEC allowed to take action and investigate and have the legal basis to go after management.
 	- protecting US resident's interest in terms of investments in securities and futures.
 
-**CFTC**
+$$
+\begin{align}
+\\
+\end{align}
+$$
+###### CFTC
 - FTT is considered to be a commodity, which is in scope for the commission to investigate
 
-**DoJ**
+###### DoJ
 - Actions of the FTX management concerns potential fraud and misconduct, so liable got charges from justice department.
 #### Question 1
 Alameda's balance sheet was dominated by FTT so it is self-referential in illiquid. 
@@ -172,7 +181,11 @@ California is the leading area for AI technology firms.
 > - *independent audit and real-time reporting* **does not** work because it is not feasible, since companies will not want to do this $\implies$ solution can backfire and it can be very costly.
 > - r*equiring approval processes and independent directors* **is not effective** since Sam and team will choose those that they can manipulate or win over to conduct fraud with.
 
----
+$$
+\begin{align}
+\\
+\end{align}
+$$
 ## Project
 For this incident, is the root cause **intentional** or **unintentional**?
 - determines the way to address the gap with a sound solution.

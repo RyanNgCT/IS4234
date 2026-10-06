@@ -242,7 +242,7 @@ Data collection relating to worker's productivity, correlated with movements of 
 - will affect employee's appraisal, evaluation, bonuses and contract renewal
 
 French Data Protection Authority (CNIL) found that they **violated several principles of the GDPR**. Amazon was fined $\texteuro 27$ million to send a warning to Amazon that *monitoring employees* is **unethical**.
-- used sort of a "detour method" to get their warning across.
+- used sort of a "detour method" to get their warning across to Amazon.
 ##### 1. Failure to comply with data minimization principles (GDPR Art. 5.1.c)
 - according to CNIL, Amazon does not require access to every detail of employee's quality and productivity indicators.
 	- such indicators used to "provide assistance" to employees or reassign them.
