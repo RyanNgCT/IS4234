@@ -161,11 +161,6 @@ Purpose is to **enable law enforcement** to investigate crime and conduct survei
 - facial recognition solutions which are used to identify individuals that are captured in photographs.
 - access to 70 billion images
 - trained on the most advanced dataset
-$$
-\begin{align}
-\\
-\end{align}
-$$
 
 Operate in the US and US support law enforcement
 - **don't have a branch in the EU**, since it will be difficult for them to comply with GDPR
@@ -218,7 +213,7 @@ How to *interpret or argue* that data activities are lawful? $\textemdash$  this
 
 $$
 \begin{align}
-\\\\
+\\
 \end{align}
 $$
 > [!warning] Remark
@@ -300,11 +295,6 @@ Criteria: They **do not need** to **continuously monitor EU citizens** as part o
 - GDPR *does not apply to them* as the business nature is different.
 - there may be some EU citizens using GoJek's service in Singapore temporarily.
 - does not matter if they do business or are located in the EU.
-$$
-\begin{align}
-\\\\\\
-\end{align}
-$$
 ### Synthetic Data
 > [!note] Synthetic Data
 > **Synthetic Data** is a new privacy engineering technique that creates a "synthetic twin" of a real dataset, replacing all personal information with artificial values, while *preserving* key statitical properties.
@@ -353,11 +343,6 @@ Three levels hierarchy
 - Data Governance Team (Stakeholders from NUS IT, Compliance and other Data Governance Teams)
 - Business (Data Stewards, Data Manager Leads/Managers) and IT (Data Custodians)
 
-$$
-\begin{align}
-\\\\
-\end{align}
-$$
 #### Discussion: NUS Data Management
 Refer to NUS Data Management Policy. Has six principles:
 - shared responsibility
