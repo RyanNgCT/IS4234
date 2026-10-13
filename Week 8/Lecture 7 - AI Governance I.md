@@ -42,32 +42,44 @@ Beneficial outcomes for people and the planet.
 	- **transparent** to users, who have a right to be informed
 	- **fairness**: ensure the AI system does not create discrimination against different demographics
 
-2. **Human-Centric AI Systems** $\textemdash$ emphasizing on the application of AI and not the knowledge exploration.
+2. **Human-Centric AI Systems** $\textemdash$ emphasis on the application of AI and *not* knowledge exploration of humans.
+	- applying technologies to everyday life.
 #### Discussion: Should AI advancement / human knowledge be Human-centric?
-Human-centric $=$ contribute for the good of human society
+> *Human-centric* $=$ systems contribute for the good of human society and societal well-being
 
-Advancements in AI are not driven by human-centric ideals, but they are driven by the curiosity of humans $\implies$ also applies to exploring frontier or novel technologies.
-- having a human-centric element is irrelevant.
+Advancements in AI **should not** driven by human-centric ideals, but they are ***driven by the curiosity of humans*** $\implies$ also applicable to exploring frontier or novel technologies.
+- not driven by human-centric aspirations as it is irrelevant.
+- profit or money are secondary considerations.
 
-Debatable. There could be merits to when AI advancement can be human-centric.
+Debatable. There could be merits to which AI advancement should be human-centric.
 #### 1. Explainability, Transparency and Fairness
+- **Explain** what the AI system is doing.
+- **Transparency** $\textemdash$ right for people to be informed; ensuring that the appropriate information provided to individuals affected by AI systems
+- **Fairness** $\textemdash$ 
+	- ensure algorithmic decisions don't create discriminatory impacts across different demographic lines.
+	- inclusion of monitoring and accounting mechanisms to avoid unintentional discrimination when *implementing* decision-making systems
+	- consulting diverse perspectives and demographics when developing systems, applications and algorithms.
 ##### Discussion: JD.com AI Debt Collection Bot
 Leading e-commerce platform in China. 
-
-Also sell Human-machine interaction platform as a technology service provider. Example of functionalities include:
+##### Business Areas
+Offers *human-machine interaction platform* as a technology service provider. Example of functionalities include:
 - online consultation robot
 - intelligent voice outbound calls
 - intelligent voice response
 
-Want to provide solutions that make out- and in-bound calls more efficient, with the use of robots. One application of which is ***debt collection*** $\implies$ "use-first-pay-later" model.
-- enables the **reduction of risk** for the seller because of the consumers not paying on time.
-- previously, human assistants are the ones going after defaulting consumers.
-- now, it is done with humanoid robots who are trained on human communication features.
-- if we put a disclaimer upfront about the robot calling, then the effectiveness of such a call would be diminished $\implies$ lower psychological effect.
-	- we ***face dilemmas*** when implementing such systems (ethical practices vs effectiveness of solutions)
+Want to provide solutions that make out- and in-bound calls more efficient, with the use of robots (that were previously done by human operators). 
+- One application of which is ***debt collection*** which utilizes a "use-first-pay-later" model $\implies$ convenient and ideal for consumers but not for merchants.
+- Enables the **reduction of risk** for the seller because of the consumers not paying on time or disappearing.
+	- Previously, human operators were the ones going after defaulting consumers for payments.
+	- Now, the task of debt collection is given to humanoid robots who are trained on human communication features (difficult to tell humans and robots apart because their tone and style is natural).
+##### Transparency trade-offs
+If we put a disclaimer upfront about the robot calling, then the **effectiveness** of such a call to collect debts *would be diminished* $\implies$ lower psychological effect (consumers can choose to ignore it).,
+- urgency of one actually paying he debt given a call from a human operator is much higher.
+- we ***face dilemmas*** when implementing such systems (ethical practices vs effectiveness of solutions)
 	
-For Singapore and China's contexts, this is alright unless they get caught.
-- the governance of AI in these countries is more laxed in that sense.
+For Singapore and China's contexts, companies can not be transparent unless they get **reported to the authorities**.
+- the governance of AI in these countries are more relaxed $\implies$ has some flexibilities
+- EU's approach is very different from that of Singapore and China.
 ## Model AI Governance Framework: Four Dimensions
 
 ### 1. Internal Governance Structures and Measures
