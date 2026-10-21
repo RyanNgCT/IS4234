@@ -237,12 +237,12 @@ Help to serve the functions of advisory and oversight. Some "default" committees
 3. **Governance Committee** $\textemdash$ evaluate company's governance structure, processes and recommend improvements where appropriate.
 4. **Nominating Committee** $\textemdash$ identifying, evaluating and nominating new directors to the board where required (i.e. turnover of directors themselves)
 	- Nominating and Governance Committees are commonly combined.
-5. **Risk Management Committee** $\textemdash$ oversight of risk management in the organization.
 
 ![board-committees-enhanced|480](../assets/board-committees-enhanced.png)
 <br>
 
 Organizations have the flexibility to create *additional committees* based on their own contexts. 
+5. **Risk Management Committee** $\textemdash$ oversight of risk management in the organization.
 6. **Culture and Sustainability (ESG)** and **Board Risk Committee** at Standard Chartered Bank
 7. **Credit Review Committee** and **Employees' Share Scheme Committee** at Maybank $\textemdash$ reviewing shares allocated to employees
 8. **Cybersecurity Committee** $\textemdash$ oversight into cybersecurity functions and posture

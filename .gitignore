@@ -2,6 +2,7 @@
 .vscode/*
 excalidraw/*
 *.pdf
+*.docx
 
 # Codex files
 tmp/*

@@ -19,6 +19,7 @@ Follows a tier-based classification system:
 - social scoring $\textemdash$ used to profile and score or rank citizens
 	- affects decision-making for companies that determine credibility, level of service as a citizen, qualifications for loans etc.
 	- fundamentally harms human rights.
+	- emotional recognition, other than for medical and safety reasons
 
 - AI systems that generate non-consensual sexually explicit and intimate content / CSAM
 	- deepfaking technologies.
