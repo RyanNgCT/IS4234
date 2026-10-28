@@ -33,8 +33,7 @@ In the contracts between DBS/Citi $\leftrightarrow$ Equinix and Equinix $\leftri
 Quite a high portion of mistakes that cause outages and incidents are from their own vendors and contractors.
 - becomes a problem for DBS which positions itself as a bank and a technology company as well $\implies$ impacts their reputations
 - DBS may need to revise or adjust their outsourcing strategy
-
-#### Example 2: CrowdStrike outage, 2024
+#### Example 2: CrowdStrike Outage, 2024
 In Windows systems, CrowdStrike's falcon is commonly used as an AV/EDR.
 - software update is defective $\implies$ machine restart and caused computer users to see the BSOD.
 - a large portion of the world runs on Windows and hence this cause lots of disruptions (i.e. Singapore Airlines' operations were disrupted).
@@ -192,3 +191,116 @@ New York rule that Amazon can no longer be able to outsource the last mile deliv
 - need to think of the rights that vendor has and what mechanisms can be put into place.
 ##### FoodPanda
 Delivery riders handle the last-mile delivery.
+## Cloud Computing Governance
+Cloud Service Providers is a important stakeholder for third party governance. Depends on company's assessment of the risk.
+
+Different types of Cloud Services available in the market (depending on the company's needs)
+- **public cloud** $\textemdash$
+	- easiest, most affordable to start with
+- **private cloud** $\textemdash$
+- **hybrid cloud** $\textemdash$
+	- seems like a balanced approach, but it is more troublesome to maintain
+#### Discussion: DBS's hybrid cloud approach
+Takes a hybrid cloud cloud approach
+- worked with Oracle for private cloud $\textemdash$ for more sensitive information, provides more control, for security and compliance
+- also had public cloud for non-sensitive traffic/information
+- not every company, especially SMEs have the budget and bandwidth to create and maintain their own private cloud
+- compliance risk is another issue that companies should take into consideration
+
+Embraces a multi-cloud infrastructure approach to **manage their concentration risks** $\implies$ single point of failure
+- from security and operational resilience POV, this is ideal $\implies$ greater resilience, scalability and reduced infrastructure costs.
+- this kind of risk is often discussed by regulators such as MAS.
+- if only have one CSP, then the impact is very high if their service goes down.
+- difficult to maintain
+#### Example: Grab
+Claims to engage both AWS and Microsoft Azure
+- most of their work is routed through AWS rather than Azure $\implies$ education and staff training, coordination and planning is more troublesome with a multi-cloud approach.
+	- have the bandwidth to afford multi-cloud strategy.
+#### Discussion: CapitalOne Cloud Strategy
+US financial institution that adopts pure public, single cloud approach $\textemdash$ closed their last data centre in 2021
+- Quite rare for financial institutions, since they handle sensitive info that should be kept on-prem.
+- use a serverless approach (i.e. do not have on-prem servers) $\implies$ "pioneering" approach
+- probably did some risk analysis/feasibility analysis and found that this is appropriate for them.
+#### Discussion: AWS Decision Framework for multi-region deployment
+Have a set of questions to answer and determine
+- has some form of resilience through multiple models offered to their clients and consumers.
+
+AWS Data centres in the middle east (UAE) got bombed by autonomous drones, due to geotensions between Iran and Israel.
+- clients assume that the disruption is temporary as AWS is expected to have disaster recovery plans.
+- said data centre is still under maintenance.
+- shows that if we only that we distribute our resources in one availability zone, then this is not effective $\implies$ split across Asia, US, Europe etc.
+### Cloud Computing Risks
+MAS allows for financial institutions to have the freedom to pick the kind of model that they want to adopt $\textemdash$ practitioners can decide what approach they want.
+### Cloud Service Models
+Infrastructure, Platform and Software as a Service providers.
+- different models mean varying degrees of control or responsibility is under the consumer or the CSP.
+#### Discussion: Which of the following responsibilities always owned by the CSP?
+Only the physical hosts, network and data centre, as well as virtualization layer.
+- physical layers are offered as a package, no option for customization.
+- other layers offer the ability to customize or manipulate it.
+- responsibility always goes to the CSP for physical layers. For the rest of the layers, responsibility is dependent on the model that is provided $\implies$ both stakeholders need to well-manage the layers under their care.
+- obviously there may be edge cases, but this is the general guideline.
+### CSA STAR Program
+Proposed by the Cloud Security Alliance.
+
+Formulated the Shared Security Responsibility Model (SSRM).
+- CSPs should adhere to a SSRM $\implies$ consumer's security team maintains some responsibilities for security.
+- Provider takes some responsibility, but not all.
+
+CSP Practitioners endorsed such a model.
+- AWS endorses this $\textemdash$ **client**'s responsibilities relates to **security in the cloud**, while **AWS's** responsibility is **security over the cloud** $\implies$ responsibility for what one can control.
+
+### Certification Scheme
+Security, Trust, Assurance and Risk
+#### CSA STAR Level 1
+- achieved through **self assessment questionnaires**, more suited for **SMEs in *lower-risk environments***, with limited business impacts
+	- submission of *consensus assessments initiative questionnaires* $\implies$ based on the CSA Cloud Control Matrix (CCM), which serves as its control list
+
+	- is a **cost effective way** to **signal** that the company has spent some effort in terms of cloud security to ==*improve trust and transparency*== $\implies$ does not apply to everyone
+
+	- want to offer **increased transparency** around security controls that they have in place
+
+- is benchmarked to *other frameworks* besides ISO/IEC 27001
+	- ISO 27002/17/18, CIS Controls v8, NIST 800-53r5 and PCI DSS v3.2.1
+	- help to address the gaps and misalignments between CCM v4 and the other frameworks mentioned above
+#### CSA STAR Level 2: Third Party Audit
+- need to engage an independent **third party auditor** to audit the organization's operational environment to certify compliance with the 197 controls per CCM v4
+
+- recommended for those operating in a ***medium- to high-risk environment*** and already adhere to the following: ISO 27001, System and Organization Control (SOC) 2, GB/T 22080-2008 (China ISMS Protection), GDPR
+	- requirement for CSPs in here are more stringent and higher
+
+- cost effective way to *==increase assurance for cloud security an privacy==*.
+
+- Zoom received a CSA STAR Level 2.
+	- between OVHCloud and Zoom, the latter has better security controls who are audited by independent third-parties.
+	- this program is not only for typically CSPs, but if providers engage CSPs to deliver their services to their consumers.
+
+### SS 584: 2020 Specification for multi-tiered cloud computing security
+- Compulsory requirement for govt agencies, but is a guideline for the general market
+
+### FedRAMP
+If an organization wants to provide services for the US government agencies, then they need to be compliant with this.
+- compliance is a requirement before working with them
+- has a more strict approach, with a lot more security controls and audits required to guarantee the security.
+- use FedRAMP compliance list to determine the list of CSPs that can work with them.
+
+### Digital Infrastructure Bill, 2026
+No restriction of CSPs that govt agencies can adopt.
+- still up to the public agency to conduct due diligence selection process.
+- but internally, still have a recommended list (but not formalized).
+- CSPs will have more compliance work to do.
+- resembles FedRAMP in the US.
+
+Licensing schemes to be strengthened:
+1. security and resilience of major cloud services and data centres.
+	- CIIOs and govt agencies can probably only choose from the list in the act in future $\implies$ CIIs are important for many daily aspects, so it makes sense to regulate them.
+	- but, we don't want to overregulate them which may be an obstacle to innovation.
+
+2. environmental sustainability of data centre operations in Singapore
+
+High chance that it is going to be passed, even with consultations with practitioners.
+
+
+
+
+
