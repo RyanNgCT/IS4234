@@ -132,6 +132,5 @@ Promotes AI development, but impose strict controls on content control, algorith
 Sort of copy the model weights from US at a massive scale.
 - anti-competition practices, reflects geo-tension in the AI race.
 
-
 ## ISO/IEC 42001: 2003 AI Management System
 GPT and Claude models are certified with the ISO standard.

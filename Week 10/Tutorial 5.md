@@ -80,8 +80,13 @@ Adam's Law is the strictest.
 
 ### California's changing approach to Frontier AI Regulations
 #### 1. Compare the regulatory approaches of SB 1047 and SB 53. Which differences most plausibly explain the Governor’s different decisions? Support your answer with evidence.
-SB 1047's metrics were based on the cost and number of computations required to develop the AI models, rather than the actual risks posed by then which could potentially give the Californian public a false sense of security about governing frontier models and discourage advancing the technology for the public good. Meanwhile, SB 53 extends the current roadmap to regulate frontier AI models by balancing innovation with public safety.
+SB 1047's metrics were based on the cost and number of computations required to develop the AI models, rather than the actual risks posed by then which could potentially give the Californian public a false sense of security about governing frontier models and discourage advancing the technology for the public good. Meanwhile, SB 53 extends the consideration of computation power and enhances California's current roadmap to regulate frontier AI models by balancing innovation with public safety.
 
+**Summary**
+- shift from rigid reliability to transparency reporting and self-disclosure.
+	- SB 1047 emphasized on safety and compliance, while SB 53 emphasizes on the transparency reporting.
+- requirements in cybersecurity protections and kill switch in SB 1047.
+- no need for independent auditing in SB53, but present in SB 1047.
 #### 2. To what extent did SB 53 address the concerns raised in the SB 1047 veto message? Which concerns remain?
 It shifts the focus from regulating frontier AI models based on catastrophic risk with the potential to:
 - cause death or serious injury to $\ge 50$ people or $\gt \text{USD} 1$ billion in damages.
@@ -91,21 +96,49 @@ It shifts the focus from regulating frontier AI models based on catastrophic ris
 
 Two concerns that remain are:
 - the bill's excessive burdens on AI companies and will contribute to a strict regulatory environment for the Californian state
-- the bill's whistleblower provisions could backfire by setting too high a bar of protection, with the definition of "covered employee" being quite narrow and limited.
+- the bill's whistleblower provisions could backfire by setting too high a bar of protection, with the definition of "covered employee" could be quite narrow and limited.
 
 [Source](https://ai-analytics.wharton.upenn.edu/wharton-accountable-ai-lab/sb-53-what-californias-new-ai-safety-law-means-for-developers/)
+
+**Concerns**
+False sense of security, if using a purely quantitative approach to regulate the frontier AI models.
+- for the later legislation, they should not use a quantitative models to quantify who are frontier model developers.
+- do not address concerns from the veto message shared by the public.
+
+Even though there are merits in addressing transparency requirements, it does not address the concerns clearly.
+- governor probably just gave up after one year.
+
 #### 3. Does SB 53 strike a better balance between AI safety and innovation, or does it weaken necessary safeguards? Critically evaluate its likely effectiveness in addressing frontier AI risks.
 SB 53 does strike a greater balance between AI safety and innovation by requiring incident reporting, whistleblower protections and limits the compliance burdens. 
 
 However, it provides weaker safeguards as developers are largely able to define their own safety frameworks, with external audits not being mandatory. Revenue exemptions could exclude well-funded developers with high revenue excluded for requirements, even if the models they build pose significant risks. Thus, SB 53 lacks independent verification and enforceable responses.
 
+**Effectiveness**
+If frontier developer publishes Frontier AI framework, publishing transparency report, critical safety incident reporting mechanism and whistleblowing protections, the California state law cannot hold the AI models as liable.
+- cannot accuse them for harm because they fulfil all the requirements (i.e. hacking of databases).
+- Anthropic AI can identify a long-lasting vulnerability in platform and access it without a fee.
+
+As long as we keep updating the requirement, they are free of obligations.
+
 #### 4. If you could restore one provision from SB 1047 to SB 53, which would you choose, and why? Consider its benefits, costs and practical enforceability.
 I would restore the compliance statements and third party audits, which is mandated by SB 1047. It requires AI model developers to submit compliance statements to the Attorney General and submit audit reports. This would strengthen regulatory oversight of the Californian government to verify that these companies actually follow through with their safety commits and make disclosures to the public more transparent.
 
-The cost would involve audit fees, possible delays in development of AI models and time to meet the compliance requirements. Enforcement is possible through the requirement to submit audit reports and dish out penalties there are no audits conducted,
+The cost would involve audit fees, possible delays in development of AI models and time to meet the compliance requirements. Enforcement is possible through the requirement to submit audit reports and dish out penalties faulting companies if there are no audits conducted.
 
 [Source 2](https://www.sciencespo.fr/public/chaire-numerique/en/2024/10/28/californias-sb1047-vs-eu-ai-act-a-comparative-analysis-of-ai-regulation/)
+
+**Physical killswitch**
+- must be a killswitch to terminate the AI model if it gets out of control and causes great harm $\implies$ physically kill it.
+
+**Independent 3rd party audit**
+- what frontier AI developers share cannot be actually verified, despite them being "transparent" $\implies$ have some concrete proof of one's claims.
+- transparency frameworks are ambiguous and vague $\implies$ hard to verify.
 #### 5. To what extent do the EU AI Act’s provisions on general-purpose AI models and California’s SB 53 converge? Identify their most significant differences and evaluate whether these differences materially affect AI safety and innovation.
 The EU AI Act covers providers of general purpose AI models, while California's SB 53 places more safety and disclosure requirements on "Large frontier developers". Under the EU AI Act, all GPAI providers carry a set of baseline transparency duties, while a subset of them carrying "systemic risk" are subject to additional requirements.
 
 For the EU AI Act, the "systemic risk" label is attached when training compute exceeds $10^{25}$ flops or when designated by the European Commission on other grounds other than this numeric threshold. Meanwhile, SB 53 defines thresholds for a foundational model as having training compute exceeding $10^{26}$ and large frontier model developer having gross revenues of over $500 million in the preceding calendar year.
+
+- EU AI Act is stricter, covers all AI developers regardless of size (scope is definitely broader).
+- EU AI Act also has stricter requirements for frontier models (emphasis on safety usage).
+	- Easier to do work in California, harder in the EU
+	- For consumer, it might make more sense to go with EU approach if they value.

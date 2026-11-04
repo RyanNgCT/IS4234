@@ -98,7 +98,7 @@ Airbus' record is much more decent than Airbus, despite still outsourcing some o
 ## Vendor Risk Management
 > [!note] Vendor Risk Management
 > Vendor Risk Management involves ensuring that use of service providers and IT suppliers does not create unacceptable risks.
-> - from MAS' POV
+> - from MAS's POV
 
 <u>Consists of 5 phases</u>
 - **Planning** $\textemdash$ deciding the scope of outsourcing, need to outsource (if any) and the risks associating with outsourcing.
@@ -249,7 +249,6 @@ Formulated the Shared Security Responsibility Model (SSRM).
 
 CSP Practitioners endorsed such a model.
 - AWS endorses this $\textemdash$ **client**'s responsibilities relates to **security in the cloud**, while **AWS's** responsibility is **security over the cloud** $\implies$ responsibility for what one can control.
-
 ### Certification Scheme
 Security, Trust, Assurance and Risk
 #### CSA STAR Level 1
