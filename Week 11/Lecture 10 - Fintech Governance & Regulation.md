@@ -12,9 +12,17 @@ Allowed to take deposits from and provide banking services to retail (i.e. indiv
 - compliance requirements will be higher than Wholesale banks.
 - i.e. GXS Bank, MariBank
 #### Digital Wholesale Banks
-Serve only organizations and not individual consumers $\implies
- SMEs and other non-retail customer segments.
+Serve only organizations and not individual consumers $\implies$ SMEs and other non-retail customer segments.
  - i.e. ANEXT Bank owned by Ant Group and Green Link Digital Bank
+
+|                            | ANEXT Bank             | MariBank                      | GXS Bank                   | Green Link Digital Bank           |
+| -------------------------- | ---------------------- | ----------------------------- | -------------------------- | --------------------------------- |
+| MAS licence                | Digital Wholesale Bank | Digital Full Bank             | Digital Full Bank          | Digital Wholesale Bank            |
+| Audience                   | Businesses             | Individuals and businesses    | Individuals and businesses | Businesses                        |
+| Operated by                | Ant International      | Sea Limited                   | Grab and Singtel           | Greenland Holdings and Linklogis⁷ |
+| Currencies held            | SGD, USD, CNH, EUR     | SGD, USD (USD is invite-only) | SGD only                   | Not stated                        |
+| SDIC SGD deposit insurance | Not insured            | Up to S$100,000               | Up to S$100,000            | Not insured                       |
+| Account opening fees       | S$0                    | S$0                           | S$0                        | Not stated                        |
 ### Trends
 Digital Banks are not exactly doing very well.
 - usually takes a while to have positive profits (first few years will have negative profits).
@@ -82,6 +90,7 @@ Regulations that apply are dependent on the **nature of the digital payment toke
 ### Payment Services (PS) Act, 2019
 Before 2019, SG has difficulties in defining and regulating cryptocurrency related services.
 - should we consider them as commodities or securities.
+- uses a risk-based regulation approach
 #### Scope and Applicability
 PS Acts includes the following types of payment services, which may be regulated differently.
 - account issuance services
