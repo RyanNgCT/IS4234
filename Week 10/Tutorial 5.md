@@ -16,7 +16,7 @@ c. Limited-risk AI system subject to specific transparency obligations
 d. Minimal- or no-risk AI system
 
 Facial recognition database for policing and law enforcement usage.
-- this AI technology should be prohibited, since it involves compiling facial recognition database by untargeted scraping facial images from the Internet $\implies$ building of such tools is unacceptable.
+- this AI technology should be prohibited, since it involves compiling facial recognition database by untargeted scraping facial images from the Internet $\implies$ building of such tools is unacceptable. 
 - tools can help law enforcement, but they are not a government agency.
 
 #### 3. Which of the following AI projects would be classified as high-risk under the EU AI Act? (Select all that apply)

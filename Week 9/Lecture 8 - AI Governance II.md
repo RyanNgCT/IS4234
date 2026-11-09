@@ -74,8 +74,8 @@ For GPAI models with systemic risks, they have more obligations $\implies$ more 
 - measured using the cumulative amount of computing power (i.e. $\gt 10^{25}$ flops).
 	- threshold is quite arbitrary in nature $\implies$ benchmarked against GPT-5 (at the time when the CoP was created).
 	- DeepSeek V4 Pro: $9.7 \times 10^{24}$ so no need to comply? $\implies$ points to a flaw in the legislation's design when it comes to more efficient models.
-		- as long as the model is powerful enough, the committee can qualify whether it is of systemic risks.
-		- take on a hybrid approach.
+
+- as long as the model is powerful enough, the committee can qualify whether it is of systemic risks, to take on a hybrid approach.
 
 - need to demonstrate cybersecurity protection and arrangements
 

@@ -31,6 +31,11 @@ d. None of the above
 When doing customer due diligence and KYC, what are the key factors required.
 
 Flagged out companies with loose regulations and sanctioned nations like North Korea, Iran and Myanmar (i.e. scam groups) $\implies$ brings about higher level of risks. 
+$$
+\begin{align}
+\\
+\end{align}
+$$
 #### 5. Which of the following cryptocurrencies can be frozen by their issuer at the token level? (Select all that apply)
 a. BTC  
 b. ETH  
@@ -53,19 +58,17 @@ Marketed as better than banks.
 - Collapse of algorithmic stablecoin TerraClassicUSD catalysed their bankruptcy.
 	- rise of withdrawals led to bank run style collapse
 
-- founder stretches the truth, as the "man of the people"
+- founder stretches the truth, considered previously to be the "man of the people", but not in reality.
 #### 1. What governance issues existed in Celsius' business practices?
 Celsius defrauded their investors, who were deceived into believing that they had a bank-like business model and their earn program was incredibly low risk when in actuality, the deposits put in by investors are made for speculative investments which came with lots of risks. Most of the yield that Celsius had were based on Stalecoin loans.
 
-The celsius founder described that the funds are safe and that the company was solvent just days before their collapse, misleading investors to think that they were not in trouble.
-
-The management of Celsius was incompetent, with top executives like the CFO and Chief Revenue Officer were arrested for money laundering and doing business with convicted money laundering.
+The Celsius founder described that the funds are safe and that the company was solvent just days before their collapse, misleading investors to think that they were not in trouble. The management of Celsius was incompetent, with top executives like the CFO and Chief Revenue Officer were arrested for money laundering and doing business with convicted money laundering.
 
 Former Celsius employee accused the company of inflating the value of the CEL token.
 
 Celsius was growing too fast with a 281% growth, which is considered to be quite fast given that the company was only establish for about 4 years.
 
-Celsius came up with a plan to reimburse customers from failed investments, who were given reinbursement tokens, which were later removed by Celsius.
+Celsius came up with a plan to reimburse customers from failed investments via reimbursement tokens, which were later taken away.
 
 - On their website, they claim that they provide insurance to the standard that Japan has.
 - Misappropriate use of consumer's assets $\implies$ directly used consumer assets for investment in products.
@@ -73,8 +76,8 @@ Celsius came up with a plan to reimburse customers from failed investments, who 
 
 #### 2. If Celsius were registered in Singapore, name TWO legal acts it would violate and identify the specific areas of violation.
 *Payment Services Act* (for failing to safeguard customer "deposits" which were basically an unsecured loan) and *Securities and Futures Act* (for defrauding consumers).
-
-**Nature of the business**
+##### Suggested Solution:
+Dependent on the **nature of the business**
 - PS Act applies to Celsius, which is a payment service provider.
 - token works as an investment as investors can earn yield and interest rates. Earn program resembles an investment product, which will be offered without a prospectus
 

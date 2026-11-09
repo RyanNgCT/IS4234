@@ -60,6 +60,7 @@ Meanwhile, AWS was responsible for ensuring the security of the underlying cloud
 
 ![tut6b-q1|570](../assets/tut6b-q1.png)
 
+##### Addendum
 WAF is **in the cloud**, which is under the client's control. The liability and responsibility lies with Capital One.
 - AWS was not found legally responsibly
 - Capital One was fined US$80 million

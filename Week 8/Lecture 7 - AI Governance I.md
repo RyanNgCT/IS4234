@@ -371,7 +371,6 @@ Key Areas include:
 - Oversight of AI Risk Management
 - Key AI Risk Management Systems, Policies and Procedures
 - AI Life Cycle Controls, Capabilities and Capacities
-
 #### Discussion: Is Singapore's AI Governance Framework Sufficient and Appropriate?
 Try not hinder innovation.
 - works for present needs, but tighter cross-border coordination is required.
