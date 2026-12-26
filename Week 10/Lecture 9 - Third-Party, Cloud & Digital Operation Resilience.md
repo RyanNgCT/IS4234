@@ -283,7 +283,7 @@ Cloud Service Providers are a **important stakeholder** for third-party governan
 
 Different types of Cloud Services available in the market (depending on each company's needs)
 - ==🟠**public cloud**== $\textemdash$ 3rd party offering computing storage, software services  to **multiple customers**
-	- easiest, most affordable to start with
+	- easiest, most affordable to start with. These are "preferable for nearly every use case".
 	- for companies w/o major privacy concerns, those enjoying pay-as-you-go or those lacking IT resources and expertise
 - ==🟠**private cloud**== $\textemdash$ dedicated cloud infra for a single organization that is either hosted internally or externally
 - ==🟠**hybrid cloud**== $\textemdash$ combination of both private and public cloud services as separate entities.

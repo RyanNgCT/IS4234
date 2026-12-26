@@ -25,6 +25,11 @@ This means that the clients had essentially released Prager from liabilities ari
 Shift responsibilities, require clients to provide them with complete information.
 - as an auditor, you are obligated to fulfil their professional due diligence to identify the red flags and loopholes $\implies$ if they fail to do so, then they have effectively failed in their job and can be held as liable.
 - will be less independent and less motivated to fulfil their due diligence.
+$$
+\begin{align}
+\\\\\\
+\end{align}
+$$
 #### Q2. What is the auditor independence Rule 2-01 of Regulation S-X?
 Auditors need to be independent in fact and in appearance to ensure their objectivity and impartiality. They must be capable of exercising objective and impartial judgement on matters pertaining to the scope of their engagement with the clients. In addition, someone who knows all the details of said auditor's relationship with their clients (if any), should be able to believe that the auditor can still make fair and unbiased judgements.
 
@@ -64,6 +69,11 @@ Meanwhile, AWS was responsible for ensuring the security of the underlying cloud
 WAF is **in the cloud**, which is under the client's control. The liability and responsibility lies with Capital One.
 - AWS was not found legally responsibly
 - Capital One was fined US$80 million
+$$
+\begin{align}
+\\
+\end{align}
+$$
 #### Q2. Research and identify the current cloud governance arrangement at Capital One.
 Capital One currently adopts a serverless-first approach where they eliminate overhead related to infrastructure to use serverless systems. They emphasize on operational excellence, with regard to how the cloud systems are designed, deployed monitored and optimized for long-term performance and reliability. Their serverless strategy involves automating infrastructure and deployment, designing their systems to be resilient against failures and outages, increasing visibility and observability and continuously improving and refining their cloud architecture.
 
